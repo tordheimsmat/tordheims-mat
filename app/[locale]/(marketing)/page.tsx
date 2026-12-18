@@ -123,6 +123,7 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
             <h2 className="font-serif text-4xl text-forest">{about("title")}</h2>
             <p className="mt-6 text-lg leading-relaxed">{about("text1")}</p>
             <p className="mt-4 text-lg leading-relaxed">{about("text2")}</p>
+            <p className="mt-4 text-lg leading-relaxed">{about("text3")}</p>
           </div>
         </section>
 

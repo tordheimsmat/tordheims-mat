@@ -40,8 +40,9 @@
   },
   "About": {
     "title": "Om mig",
-    "text1": "Jag heter Jannis Tordheim och har arbetat som kock i snart tio år, som kökschef, dessertkock och privatkock.",
-    "text2": "Jag är halvgrek och halvsvensk, och det märks i maten: skandinavisk matlagning med medelhavsinfluenser. Min styrka är oväntade kombinationer som får gästerna att fråga hur det ens går ihop.",
+    "text1": "Jag heter Jannis Tordheim och har jobbat som kock i snart tio år, som kökschef, dessertkock och privatkock.",
+    "text2": "Min pappa kommer från Grekland, och hemma har maten alltid stått i centrum. Det är runt matbordet relationer och minnen skapas. Smakfulla minnen är hållbara minnen.",
+    "text3": "Jag tror på rena smaker med en oväntad touch. Jag lagar skandinaviskt med influenser från omvärlden, främst Medelhavet, och min smakprofil drar mer åt det syrliga än det rustika.",
     "imageAlt": "Jannis Tordheim i kockrock med armarna i kors",
     "photoCredit": "Foto: Amanda Lindgren"
   },
