@@ -1,0 +1,60 @@
+{
+  "Meta": {
+    "title": "Tordheims Mat – privatkock för företag och hem",
+    "description": "Skandinavisk matlagning med medelhavsinfluenser. Middagar hemma och event på kontoret, lagade på plats av kocken Jannis Tordheim."
+  },
+  "Nav": {
+    "services": "Tjänster",
+    "about": "Om mig",
+    "gallery": "Galleri",
+    "contact": "Kontakt",
+    "language": "English"
+  },
+  "Hero": {
+    "eyebrow": "Privatkock · Event · Företag",
+    "title": "Solens mat i skandinavisk, modern tolkning",
+    "lead": "Jag lagar restaurangmat hemma hos er eller på kontoret. Skandinaviska råvaror möter medelhavets värme, med oväntade kombinationer i varje rätt.",
+    "cta": "Skicka en förfrågan",
+    "secondary": "Se tjänsterna"
+  },
+  "Services": {
+    "title": "Tjänster",
+    "lead": "Det mesta förbereds i mitt kök. På plats färdigställer och serverar jag, så att ni kan fokusera på gästerna.",
+    "home": {
+      "title": "Middag hemma hos er",
+      "text": "En flerrättersmiddag i ert eget kök, för födelsedagen, jubileet eller bara för att. Jag tar hand om allt från meny till servering."
+    },
+    "office": {
+      "title": "Event på kontoret",
+      "text": "Fine dining på jobbet: kundmiddagar, kickoffs och teamkvällar. Vill ni ha vin till maten tar vi fram en meny med vinparning."
+    },
+    "other": {
+      "title": "Något annat i tankarna?",
+      "text": "Jag tar gärna emot andra förfrågningar. Hör av er, vi kan alltid diskutera upplägget."
+    },
+    "requirementsTitle": "Det här behövs på plats",
+    "requirements": "Spis, ugn, kyl och frys. Har ni även porslin, bestick, glas och diskmaskin är det ett plus.",
+    "price": "Pris efter förfrågan · Uppdrag från {amount}"
+  },
+  "About": {
+    "title": "Om mig",
+    "text1": "Jag heter Jannis Tordheim och har arbetat som kock i snart tio år, som kökschef, dessertkock och privatkock.",
+    "text2": "Jag är halvgrek och halvsvensk, och det märks i maten: skandinavisk matlagning med medelhavsinfluenser. Min styrka är oväntade kombinationer som får gästerna att fråga hur det ens går ihop.",
+    "imageAlt": "Ricottagnudi med tomatbuljong och ett glas rött vin på ett träbord"
+  },
+  "Gallery": {
+    "title": "Från köket",
+    "credit": "Foto: Jannis Tordheim"
+  },
+  "Contact": {
+    "title": "Hör av dig",
+    "lead": "Berätta vad ni planerar, när och för hur många, så återkommer jag med ett förslag.",
+    "soon": "Kontaktformuläret kommer i nästa version av sidan.",
+    "email": "E-post",
+    "phone": "Telefon"
+  },
+  "Footer": {
+    "rights": "Alla rättigheter förbehållna.",
+    "orgNr": "Org.nr"
+  }
+}

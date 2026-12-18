@@ -1,0 +1,60 @@
+{
+  "Meta": {
+    "title": "Tordheims Mat – private chef for companies and homes",
+    "description": "Scandinavian cooking with Mediterranean influences. Dinners at home and events at the office, cooked on site by chef Jannis Tordheim."
+  },
+  "Nav": {
+    "services": "Services",
+    "about": "About",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "language": "Svenska"
+  },
+  "Hero": {
+    "eyebrow": "Private chef · Events · Companies",
+    "title": "Food of the sun, in a modern Scandinavian take",
+    "lead": "I cook restaurant-quality food in your home or at your office. Scandinavian produce meets Mediterranean warmth, with unexpected combinations in every dish.",
+    "cta": "Send an inquiry",
+    "secondary": "See services"
+  },
+  "Services": {
+    "title": "Services",
+    "lead": "Most of the work is prepared in my kitchen. On site I finish and serve, so you can focus on your guests.",
+    "home": {
+      "title": "Dinner at your home",
+      "text": "A multi-course dinner in your own kitchen, for a birthday, an anniversary or just because. I take care of everything from menu to service."
+    },
+    "office": {
+      "title": "Events at the office",
+      "text": "Fine dining at work: client dinners, kick-offs and team evenings. If you want wine with the food, we put together a menu with wine pairing."
+    },
+    "other": {
+      "title": "Something else in mind?",
+      "text": "I'm happy to take other requests. Get in touch, we can always discuss the setup."
+    },
+    "requirementsTitle": "What's needed on site",
+    "requirements": "Stove, oven, fridge and freezer. Plates, cutlery, glasses and a dishwasher are a plus.",
+    "price": "Price on request · Assignments from {amount}"
+  },
+  "About": {
+    "title": "About me",
+    "text1": "My name is Jannis Tordheim and I have worked as a chef for nearly ten years, as head chef, pastry chef and private chef.",
+    "text2": "I'm half Greek and half Swedish, and you can taste it: Scandinavian cooking with Mediterranean influences. My strength is unexpected combinations that make guests wonder how it even works.",
+    "imageAlt": "Ricotta gnudi with tomato broth and a glass of red wine on a wooden table"
+  },
+  "Gallery": {
+    "title": "From the kitchen",
+    "credit": "Photo: Jannis Tordheim"
+  },
+  "Contact": {
+    "title": "Get in touch",
+    "lead": "Tell me what you're planning, when and for how many, and I'll come back with a proposal.",
+    "soon": "The inquiry form is coming in the next version of the site.",
+    "email": "Email",
+    "phone": "Phone"
+  },
+  "Footer": {
+    "rights": "All rights reserved.",
+    "orgNr": "Org. no."
+  }
+}
