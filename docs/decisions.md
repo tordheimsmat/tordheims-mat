@@ -10,3 +10,4 @@
 - **Bilder:** från receptserien "Fine wining på kontoret", foto Jannis Tordheim.
 - **Porträtt:** jannis.jpg i "Om mig", foto Amanda Lindgren (anges under bilden).
 - **Område:** Stockholm med omnejd, även resten av landet. Resa och övernattning betalas av kunden vid längre avstånd.
+- **Ton:** all text i jag-form ("jag"), aldrig "vi". Jannis är ensam hantverkaren bakom maten, inget team.

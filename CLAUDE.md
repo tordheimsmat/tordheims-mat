@@ -34,6 +34,7 @@ npm run build       # produktionsbygge (kontrollerar även att sv/en har samma n
 - E-post via en enda `sendEmail()` i `lib/email.ts`; logga i stället för att krascha om den inte är konfigurerad.
 - Företagsuppgifter (namn, kontakt) finns bara i `lib/site.ts`.
 - Inga hemligheter i Git; håll `.env.example` uppdaterad.
+- Ton: all text i jag-form, aldrig "vi" (Jannis arbetar ensam).
 - Matbilder: ange alltid "Foto: Jannis Tordheim". Porträttet av Jannis (jannis.jpg): "Foto: Amanda Lindgren".
 
 ## Kvalitetskrav
