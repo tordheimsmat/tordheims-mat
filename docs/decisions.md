@@ -2,7 +2,7 @@
 
 ## 2026-12-18
 - **Namn:** Tordheims Mat. Ingen logga ännu; namnet sätts i serif-typsnitt som ordmärke.
-- **Färger:** "Aubergine & citron" – aubergine #3D1A2B, citron #CFAE2A, ljus bakgrund #F6F0E6, text #1B1418. Ersatte "Nordisk skog" som kändes för försiktig.
+- **Färger:** "Kol & rost" – nästan svart #161616, benvit #F3F0EA, rostaccent #C0633A. Valdes kväll 2026-12-18 efter "Nordisk skog" och "Aubergine & citron"; bilderna står för färgen.
 - **Typsnitt:** Playfair Display (rubriker) och Inter (brödtext, underrubriker och knappar), via next/font. Ändrat 2026-12-18 på Jannis begäran; League Spartan var alternativet.
 - **Tjänster:** Middag hemma hos er, Event på kontoret, samt övriga förfrågningar. Pris efter förfrågan.
 - **Språk:** svenska på `/` (ingen automatisk språkväxling efter webbläsaren), engelska på `/en`.

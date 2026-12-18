@@ -6,14 +6,14 @@
   
 */
 @theme {
-  /* Palett "Aubergine & citron" (vald 2026-12-18). Namnen beskriver rollen, inte färgen, så att paletten kan bytas här utan att röra resten av koden. */
-  --color-primary: #3d1a2b; /* Huvudfärg: rubriker, knappar, mörka sektioner */
-  --color-primary-dark: #2a1020;
-  --color-surface: #f6f0e6; /* Bakgrund */
-  --color-surface-dark: #ebdfcc;
-  --color-accent: #cfae2a; /* Accent: knappar och detaljer på mörk botten, citattecken */
-  --color-accent-dark: #7d6510; /* Accent som text på ljus botten (läsbarhet) */
-  --color-ink: #1b1418; /* Brödtext */
+  /* Palett "Kol & rost" (vald 2026-12-18). Namnen beskriver rollen, inte färgen, så att paletten kan bytas här utan att röra resten av koden. */
+  --color-primary: #161616; /* Huvudfärg: rubriker, knappar, mörka sektioner */
+  --color-primary-dark: #0b0b0b;
+  --color-surface: #f3f0ea; /* Bakgrund */
+  --color-surface-dark: #e7e2d8;
+  --color-accent: #c0633a; /* Accent: knappar och detaljer på mörk botten, citattecken */
+  --color-accent-dark: #8f3f20; /* Accent som text på ljus botten (läsbarhet) */
+  --color-ink: #161616; /* Brödtext */
 
   /* Typsnitt: Playfair Display för rubriker, Inter för brödtext och knappar. */
   --font-display: var(--font-playfair), Georgia, serif;
