@@ -90,10 +90,16 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
               ))}
             </div>
             <div className="mt-10 flex flex-col gap-4 border-t border-brass/40 pt-8 md:flex-row md:justify-between">
-              <p className="max-w-xl">
-                <span className="font-medium text-forest">{services("requirementsTitle")}: </span>
-                {services("requirements")}
-              </p>
+              <div className="max-w-xl space-y-3">
+                <p>
+                  <span className="font-medium text-forest">{services("requirementsTitle")}: </span>
+                  {services("requirements")}
+                </p>
+                <p>
+                  <span className="font-medium text-forest">{services("areaTitle")}: </span>
+                  {services("area")}
+                </p>
+              </div>
               <p className="font-medium text-brass">{services("price", { amount })}</p>
             </div>
           </div>

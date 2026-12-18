@@ -9,3 +9,4 @@
 - **Next.js 16:** middleware heter nu `proxy.ts`. Cache Components är påslaget.
 - **Bilder:** från receptserien "Fine wining på kontoret", foto Jannis Tordheim.
 - **Porträtt:** jannis.jpg i "Om mig", foto Amanda Lindgren (anges under bilden).
+- **Område:** Stockholm med omnejd, även resten av landet. Resa och övernattning betalas av kunden vid längre avstånd.

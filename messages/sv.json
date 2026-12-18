@@ -34,6 +34,8 @@
     },
     "requirementsTitle": "Det här behövs på plats",
     "requirements": "Spis, ugn, kyl och frys. Har ni även porslin, bestick, glas och diskmaskin är det ett plus.",
+    "areaTitle": "Var",
+    "area": "Stockholm med omnejd, men jag åker gärna runt i hela landet. Vid längre avstånd tillkommer ersättning för resa och eventuell övernattning.",
     "price": "Pris efter förfrågan · Uppdrag från {amount}"
   },
   "About": {
