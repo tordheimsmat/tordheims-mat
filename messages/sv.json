@@ -1,0 +1,114 @@
+{
+  "Meta": {
+    "title": "Tordheims Mat – privatkock för företag och hem",
+    "description": "Skandinavisk matlagning med medelhavsinfluenser. Middagar hemma och event på kontoret, lagade på plats av kocken Jannis Tordheim."
+  },
+  "Nav": {
+    "services": "Tjänster",
+    "about": "Om mig",
+    "menu": "Meny",
+    "gallery": "Galleri",
+    "contact": "Kontakt",
+    "language": "English"
+  },
+  "Hero": {
+    "eyebrow": "Privatkock · Event · Företag",
+    "title": "Solens mat i skandinavisk, modern tolkning",
+    "lead": "Jag lagar restaurangmat hemma hos er eller på kontoret. Skandinaviska råvaror möter medelhavets värme, med oväntade kombinationer i varje rätt.",
+    "cta": "Skicka en förfrågan",
+    "secondary": "Se tjänsterna"
+  },
+  "Services": {
+    "title": "Tjänster",
+    "lead": "Det mesta förbereds i mitt kök. På plats färdigställer och serverar jag, så att ni kan fokusera på gästerna.",
+    "home": {
+      "title": "Middag hemma hos er",
+      "text": "En flerrättersmiddag i ert eget kök, för födelsedagen, jubileet eller bara för att. Jag tar hand om allt från meny till servering."
+    },
+    "office": {
+      "title": "Event på kontoret",
+      "text": "Fine dining på jobbet: kundmiddagar, kickoffs och teamkvällar. Vill ni ha vin till maten sätter jag ihop en meny med vinparning."
+    },
+    "other": {
+      "title": "Något annat i tankarna?",
+      "text": "Jag tar gärna emot andra förfrågningar. Hör av er, jag är alltid öppen för att diskutera upplägget."
+    },
+    "requirementsTitle": "Det här behövs på plats",
+    "requirements": "Spis, ugn, kyl och frys. Har ni även porslin, bestick, glas och diskmaskin är det ett plus.",
+    "areaTitle": "Var",
+    "area": "Stockholm med omnejd, men jag åker gärna runt i hela landet. Vid längre avstånd tillkommer ersättning för resa och eventuell övernattning.",
+    "price": "Pris efter förfrågan"
+  },
+  "About": {
+    "title": "Om mig",
+    "text1": "Jag heter Jannis Tordheim och har jobbat som kock i snart tio år, som kökschef, dessertkock och privatkock.",
+    "text2": "Min pappa kommer från Grekland, och hemma har maten alltid stått i centrum. Det är runt matbordet relationer och minnen skapas.",
+    "quote": "Smakfulla minnen är hållbara minnen.",
+    "text3": "Jag tror på rena smaker med en oväntad touch. Jag lagar skandinaviskt med influenser från omvärlden, främst Medelhavet, och min smakprofil drar mer åt det syrliga än det rustika.",
+    "imageAlt": "Jannis Tordheim i kockrock med armarna i kors",
+    "photoCredit": "Foto: Amanda Lindgren"
+  },
+  "Gallery": {
+    "title": "Från köket",
+    "credit": "Foto: Jannis Tordheim"
+  },
+  "Contact": {
+    "title": "Hör av dig",
+    "lead": "Berätta vad ni planerar, när och för hur många, så återkommer jag med ett förslag.",
+    "soon": "Kontaktformuläret kommer i nästa version av sidan.",
+    "email": "E-post",
+    "phone": "Telefon"
+  },
+  "Footer": {
+    "rights": "Alla rättigheter förbehållna."
+  },
+  "Statement": {
+    "text": "Sött. Salt. Syrligt. Mustigt."
+  },
+  "Menu": {
+    "eyebrow": "Exempelmeny",
+    "title": "En kväll kan se ut så här",
+    "lead": "Sex rätter med vin till varje. Vinerna valdes av sommelieren Simon Källquist. Varje meny sätter jag ihop efter er och tillfället.",
+    "imageAlt": "Äppel- och kumminparfait på ett träbord",
+    "courses": [
+      {
+        "name": "Amuse bouche",
+        "desc": "Räkquenelle med 'ndujasmör, gurkvinägrett och krasse",
+        "wine": ""
+      },
+      {
+        "name": "Råbiff",
+        "desc": "Vinägrett på ugnsbakad lök, picklade korianderfrön, dragonkräm och surdegssmul",
+        "wine": "Bishop's Peak Pinot Noir 2023 · Kalifornien"
+      },
+      {
+        "name": "Gnudi",
+        "desc": "Parmigiano Reggiano, ricotta, kapris, gravad citron, vildoregano, pinjenötter och koleldad tomatbuljong",
+        "wine": "Bender Riesling 2025 · Pfalz"
+      },
+      {
+        "name": "Kycklingballotine",
+        "desc": "Svensk gårdskyckling, skum på murklor och vin jaune, salviasmörad sötpotatispavé",
+        "wine": "Poggio San Polo Chianti 2025 · Toscana"
+      },
+      {
+        "name": "Gorgonzolapannacotta",
+        "desc": "Dragonkanderade pistagenötter, päron och rödlöksmarmelad",
+        "wine": "Château Menota 2022 · Bordeaux"
+      },
+      {
+        "name": "Äppel- och kumminparfait",
+        "desc": "Fransk mandelkaka med rosmarinsocker, granny smith-snö, stekt jäst och yoghurtchips",
+        "wine": "Castiôn Moscato d'Asti 2025 · Piemonte"
+      }
+    ]
+  },
+  "Images": {
+    "heroPortrait": "Jannis Tordheim håller en grillad spetskål",
+    "heroDish": "Råbiff med dragonmajonnäs på svart tallrik",
+    "aboutPlayful": "Jannis Tordheim bakom en bränd spetskål",
+    "home": "Kycklingballotine och ett glas vitt vin på ett dukat bord",
+    "office": "Fikabord med kaffe, tårta och kakor på betongbord",
+    "other": "Filopaj toppad med dill och krasse"
+  }
+}
