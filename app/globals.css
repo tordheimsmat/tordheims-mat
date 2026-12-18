@@ -11,7 +11,8 @@
   --color-primary-dark: #2a1020;
   --color-surface: #f6f0e6; /* Bakgrund */
   --color-surface-dark: #ebdfcc;
-  --color-accent: #cfae2a; /* Accent: detaljer, citat, priser */
+  --color-accent: #cfae2a; /* Accent: knappar och detaljer på mörk botten, citattecken */
+  --color-accent-dark: #7d6510; /* Accent som text på ljus botten (läsbarhet) */
   --color-ink: #1b1418; /* Brödtext */
 
   /* Typsnitt: Playfair Display för rubriker, Inter för brödtext och knappar. */

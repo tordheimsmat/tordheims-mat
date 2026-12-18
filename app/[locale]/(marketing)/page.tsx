@@ -138,7 +138,7 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
                   {services("area")}
                 </p>
               </div>
-              <p className="font-medium text-accent">
+              <p className="font-medium text-accent-dark">
                 {services("price", { amount })}
               </p>
             </div>
