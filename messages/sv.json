@@ -6,6 +6,7 @@
   "Nav": {
     "services": "Tjänster",
     "about": "Om mig",
+    "menu": "Meny",
     "gallery": "Galleri",
     "contact": "Kontakt",
     "language": "English"
@@ -60,5 +61,54 @@
   },
   "Footer": {
     "rights": "Alla rättigheter förbehållna."
+  },
+  "Statement": {
+    "text": "Sweet, savory, tangy, hearty."
+  },
+  "Menu": {
+    "eyebrow": "Exempelmeny",
+    "title": "En kväll kan se ut så här",
+    "lead": "Sex rätter med vin till varje. Vinerna valdes av sommelieren Simon Källquist. Varje meny sätter jag ihop efter er och tillfället.",
+    "imageAlt": "Illustrerat menykort med de sex rätterna och vinerna",
+    "courses": [
+      {
+        "name": "Amuse bouche",
+        "desc": "Räkquenelle med 'ndujasmör, gurkvinägrett och krasse",
+        "wine": ""
+      },
+      {
+        "name": "Råbiff",
+        "desc": "Vinägrett på ugnsbakad lök, picklade korianderfrön, dragonkräm och surdegssmul",
+        "wine": "Bishop's Peak Pinot Noir 2023 · Kalifornien"
+      },
+      {
+        "name": "Gnudi",
+        "desc": "Parmigiano Reggiano, ricotta, kapris, gravad citron, vildoregano, pinjenötter och koleldad tomatbuljong",
+        "wine": "Bender Riesling 2025 · Pfalz"
+      },
+      {
+        "name": "Kycklingballotine",
+        "desc": "Svensk gårdskyckling, skum på murklor och vin jaune, salviasmörad sötpotatispavé",
+        "wine": "Poggio San Polo Chianti 2025 · Toscana"
+      },
+      {
+        "name": "Gorgonzolapannacotta",
+        "desc": "Dragonkanderade pistagenötter, päron och rödlöksmarmelad",
+        "wine": "Château Menota 2022 · Bordeaux"
+      },
+      {
+        "name": "Äppel- och kumminparfait",
+        "desc": "Fransk mandelkaka med rosmarinsocker, granny smith-snö, stekt jäst och yoghurtchips",
+        "wine": "Castiôn Moscato d'Asti 2025 · Piemonte"
+      }
+    ]
+  },
+  "Images": {
+    "heroPortrait": "Jannis Tordheim håller en grillad spetskål",
+    "heroDish": "Råbiff med dragonmajonnäs på svart tallrik",
+    "aboutPlayful": "Jannis Tordheim bakom en bränd spetskål",
+    "home": "Kycklingballotine och ett glas vitt vin på ett dukat bord",
+    "office": "Fikabord med kaffe, tårta och kakor på betongbord",
+    "other": "Filopaj toppad med dill och krasse"
   }
 }

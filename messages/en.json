@@ -6,6 +6,7 @@
   "Nav": {
     "services": "Services",
     "about": "About",
+    "menu": "Menu",
     "gallery": "Gallery",
     "contact": "Contact",
     "language": "Svenska"
@@ -60,5 +61,54 @@
   },
   "Footer": {
     "rights": "All rights reserved."
+  },
+  "Statement": {
+    "text": "Sweet, savory, tangy, hearty."
+  },
+  "Menu": {
+    "eyebrow": "Sample menu",
+    "title": "An evening could look like this",
+    "lead": "Six courses with a wine for each. The wines were chosen by sommelier Simon Källquist. I put every menu together for you and the occasion.",
+    "imageAlt": "Illustrated menu card listing the six courses and wines",
+    "courses": [
+      {
+        "name": "Amuse bouche",
+        "desc": "Prawn quenelle with 'nduja butter, cucumber vinaigrette and cress",
+        "wine": ""
+      },
+      {
+        "name": "Steak tartare",
+        "desc": "Baked onion vinaigrette, pickled coriander seeds, tarragon cream and sourdough crumb",
+        "wine": "Bishop's Peak Pinot Noir 2023 · California"
+      },
+      {
+        "name": "Gnudi",
+        "desc": "Parmigiano Reggiano, ricotta, capers, cured lemon, wild oregano, pine nuts and charcoal-grilled tomato broth",
+        "wine": "Bender Riesling 2025 · Pfalz"
+      },
+      {
+        "name": "Chicken ballotine",
+        "desc": "Swedish farm chicken, morel and vin jaune foam, sage-buttered sweet potato pavé",
+        "wine": "Poggio San Polo Chianti 2025 · Tuscany"
+      },
+      {
+        "name": "Gorgonzola panna cotta",
+        "desc": "Tarragon-candied pistachios, pears and red onion marmalade",
+        "wine": "Château Menota 2022 · Bordeaux"
+      },
+      {
+        "name": "Cumin and apple parfait",
+        "desc": "French almond cake with rosemary sugar, Granny Smith snow, fried yeast and yoghurt crisps",
+        "wine": "Castiôn Moscato d'Asti 2025 · Piedmont"
+      }
+    ]
+  },
+  "Images": {
+    "heroPortrait": "Jannis Tordheim holding a grilled pointed cabbage",
+    "heroDish": "Steak tartare with tarragon mayonnaise on a black plate",
+    "aboutPlayful": "Jannis Tordheim behind a charred pointed cabbage",
+    "home": "Chicken ballotine and a glass of white wine on a laid table",
+    "office": "Coffee, cake and pastries on a concrete table",
+    "other": "Filo pie topped with dill and cress"
   }
 }
