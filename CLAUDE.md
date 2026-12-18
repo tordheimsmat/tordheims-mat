@@ -35,7 +35,7 @@ npm run build       # produktionsbygge (kontrollerar även att sv/en har samma n
 - Företagsuppgifter (namn, kontakt) finns bara i `lib/site.ts`.
 - Inga hemligheter i Git; håll `.env.example` uppdaterad.
 - Ton: all text i jag-form, aldrig "vi" (Jannis arbetar ensam).
-- Matbilder: ange alltid "Foto: Jannis Tordheim". Porträttet av Jannis (jannis.jpg): "Foto: Amanda Lindgren".
+- Matbilder: ange alltid "Foto: Jannis Tordheim". Alla porträtt av Jannis (jannis*.jpg): "Foto: Amanda Lindgren". Inga lånade bilder eller illustrationer från nätet.
 
 ## Kvalitetskrav
 typecheck, lint och build måste passera före varje merge. Beslut dokumenteras daterade i `docs/decisions.md`.

@@ -13,3 +13,4 @@
 - **Ton:** all text i jag-form ("jag"), aldrig "vi". Jannis är ensam hantverkaren bakom maten, inget team.
 - **Citat:** "Smakfulla minnen är hållbara minnen." lyfts ur brödtexten som magasinscitat (stora citattecken, kursiv).
 - **Rikare sida (kväll 2026-12-18):** Jannis tyckte sidan såg för fattig och AI-genererad ut. Nu: personligt porträtt i heron, citronband med "Sweet, savory, tangy, hearty.", tjänstekort med bild, exempelmeny med viner, galleri i murverk och kontakt på citronbotten.
+- **Bildrättigheter:** all mat är fotad av Jannis, alla porträtt av Amanda Lindgren. Det lånade menykortet togs bort (upphovsrätt).

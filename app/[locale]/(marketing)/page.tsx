@@ -80,17 +80,22 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
               </div>
             </div>
             <div className="relative mx-auto w-full max-w-md md:max-w-none">
-              <figure className="relative aspect-[4/5] overflow-hidden rounded-card shadow-card md:ml-12">
-                <Image
-                  src="/images/jannis-portratt.jpg"
-                  alt={img("heroPortrait")}
-                  fill
-                  priority
-                  sizes="(min-width: 768px) 45vw, 100vw"
-                  className="object-cover"
-                />
+              <figure className="md:ml-12">
+                <div className="relative aspect-[4/5] overflow-hidden rounded-card shadow-card">
+                  <Image
+                    src="/images/jannis-portratt.jpg"
+                    alt={img("heroPortrait")}
+                    fill
+                    priority
+                    sizes="(min-width: 768px) 45vw, 100vw"
+                    className="object-cover"
+                  />
+                </div>
+                <figcaption className="mt-2 text-right text-xs italic text-surface/60">
+                  {about("photoCredit")}
+                </figcaption>
               </figure>
-              <figure className="absolute -bottom-8 -left-4 aspect-square w-40 overflow-hidden rounded-card border-4 border-primary shadow-card md:-left-6 md:w-56">
+              <figure className="absolute bottom-0 -left-4 aspect-square w-40 overflow-hidden rounded-card border-4 border-primary shadow-card md:-left-6 md:w-56">
                 <Image
                   src="/images/hero.jpg"
                   alt={img("heroDish")}
@@ -207,9 +212,9 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
         {/* Exempelmeny: konkret innehåll i stället för allmänna ord */}
         <section id="meny" className="scroll-mt-20 bg-primary py-24 text-surface">
           <div className="mx-auto grid max-w-6xl gap-16 px-6 md:grid-cols-[1fr_1.3fr]">
-            <figure className="relative mx-auto aspect-[746/1048] w-full max-w-sm self-start overflow-hidden rounded-card shadow-card md:sticky md:top-24">
+            <figure className="relative mx-auto aspect-[4/5] w-full max-w-sm self-start overflow-hidden rounded-card shadow-card md:sticky md:top-24">
               <Image
-                src="/images/menykort.jpg"
+                src="/images/parfait-bord.jpg"
                 alt={menu("imageAlt")}
                 fill
                 sizes="(min-width: 768px) 35vw, 100vw"
