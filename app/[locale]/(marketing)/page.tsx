@@ -8,16 +8,16 @@ import { site } from "@/lib/site";
 
 type Course = { name: string; desc: string; wine: string };
 
-// Galleriet: blandade format ger ett mer levande, magasinsaktigt intryck.
+// Galleriet: åtta bilder i lika stora rutor.
 const gallery = [
-  { src: "/images/kolsvart.jpg", alt: "Kolsvart rätt med bränd kål på en rostbrun tallrik", w: 1205, h: 1600 },
-  { src: "/images/rabiff-vit.jpg", alt: "Råbiff med dragonmajonnäs på vit tallrik", w: 1280, h: 1600 },
-  { src: "/images/gnudi.jpg", alt: "Ricottagnudi i koleldad tomatbuljong", w: 921, h: 1152 },
-  { src: "/images/parfait.jpg", alt: "Äppel- och kumminparfait med mandelkaka", w: 922, h: 1152 },
-  { src: "/images/pannacotta-vin.jpg", alt: "Gorgonzolapannacotta med päron och ett glas sött vin", w: 864, h: 1152 },
-  { src: "/images/gnudi-bord.jpg", alt: "Ricottagnudi med ett glas rött vin på ett träbord", w: 921, h: 1152 },
-  { src: "/images/ballotine.jpg", alt: "Kycklingballotine på mörk tallrik", w: 921, h: 1152 },
-  { src: "/images/pannacotta.jpg", alt: "Gorgonzolapannacotta på mörk tallrik", w: 864, h: 1152 },
+  { src: "/images/kolsvart.jpg", alt: "Kolsvart rätt med bränd kål på en rostbrun tallrik" },
+  { src: "/images/rabiff-vit.jpg", alt: "Råbiff med dragonmajonnäs på vit tallrik" },
+  { src: "/images/gnudi.jpg", alt: "Ricottagnudi i koleldad tomatbuljong" },
+  { src: "/images/parfait.jpg", alt: "Äppel- och kumminparfait med mandelkaka" },
+  { src: "/images/pannacotta-vin.jpg", alt: "Gorgonzolapannacotta med päron och ett glas sött vin" },
+  { src: "/images/gnudi-bord.jpg", alt: "Ricottagnudi med ett glas rött vin på ett träbord" },
+  { src: "/images/ballotine.jpg", alt: "Kycklingballotine på mörk tallrik" },
+  { src: "/images/pannacotta.jpg", alt: "Gorgonzolapannacotta på mörk tallrik" },
 ];
 
 export default function HomePage({ params }: PageProps<"/[locale]">) {
@@ -41,161 +41,130 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
     { key: "other", src: "/images/filopaj.jpg" },
   ] as const;
 
+  // Alla sektioner använder samma 12-kolumnersgrid, så att kanter och bilder linjerar.
+  const container = "mx-auto max-w-6xl px-6";
+  const grid = "grid grid-cols-1 gap-x-8 gap-y-10 md:grid-cols-12";
+  const button =
+    "inline-flex items-center justify-center rounded-card px-7 py-3.5 font-semibold transition";
+
   return (
     <>
       <Header />
       <main id="top" className="flex-1">
-        {/* Hero: personlig, med Jannis själv i bild */}
-        <section className="overflow-hidden bg-primary text-surface">
-          <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-16 md:grid-cols-[1.1fr_1fr] md:py-24">
-            <div>
+        {/* Hero */}
+        <section className="bg-primary text-surface">
+          <div className={`${container} ${grid} items-center py-16 md:py-24`}>
+            <div className="md:col-span-6">
               <p className="mb-5 text-sm font-semibold uppercase tracking-[0.2em] text-accent">
                 {hero("eyebrow")}
               </p>
-              <h1 className="font-display text-5xl font-semibold leading-[1.05] md:text-7xl">
+              <h1 className="font-display text-5xl font-semibold leading-[1.05] md:text-6xl">
                 {hero("title")}
               </h1>
               <p className="mt-8 max-w-prose text-lg leading-relaxed text-surface/85">
                 {hero("lead")}
               </p>
               <div className="mt-10 flex flex-wrap gap-4">
-                <a
-                  href="#kontakt"
-                  className="rounded-full bg-accent px-7 py-3.5 font-semibold text-ink hover:brightness-110"
-                >
+                <a href="#kontakt" className={`${button} bg-accent text-ink hover:brightness-110`}>
                   {hero("cta")}
                 </a>
                 <a
                   href="#meny"
-                  className="rounded-full border border-surface/60 px-7 py-3.5 font-semibold text-surface hover:bg-surface/10"
+                  className={`${button} border border-surface/60 text-surface hover:bg-surface/10`}
                 >
                   {menu("eyebrow")}
                 </a>
               </div>
             </div>
-            <div className="relative mx-auto w-full max-w-md md:max-w-none">
-              <figure className="md:ml-12">
-                <div className="relative aspect-[4/5] overflow-hidden rounded-card shadow-card">
-                  <Image
-                    src="/images/jannis-portratt.jpg"
-                    alt={img("heroPortrait")}
-                    fill
-                    priority
-                    sizes="(min-width: 768px) 45vw, 100vw"
-                    className="object-cover"
-                  />
-                </div>
-                <figcaption className="mt-2 text-right text-xs italic text-surface/60">
-                  {about("photoCredit")}
-                </figcaption>
-              </figure>
-              <figure className="absolute bottom-0 -left-4 aspect-square w-40 overflow-hidden rounded-card border-4 border-primary shadow-card md:-left-6 md:w-56">
+            <figure className="md:col-span-6">
+              <div className="relative aspect-[4/5] overflow-hidden rounded-card">
                 <Image
-                  src="/images/hero.jpg"
-                  alt={img("heroDish")}
+                  src="/images/jannis-portratt.jpg"
+                  alt={img("heroPortrait")}
                   fill
-                  sizes="(min-width: 768px) 15rem, 10rem"
+                  priority
+                  sizes="(min-width: 768px) 50vw, 100vw"
                   className="object-cover"
                 />
-              </figure>
-            </div>
+              </div>
+              <figcaption className="mt-2 text-xs italic text-surface/60">{about("photoCredit")}</figcaption>
+            </figure>
           </div>
         </section>
 
-        {/* Jannis egna ord om sin smakprofil, som ett typografiskt band */}
-        <section className="bg-accent py-10 text-primary">
-          <p className="mx-auto max-w-6xl px-6 text-center font-display text-4xl italic md:text-6xl">
+        {/* Jannis egna ord om sin smakprofil */}
+        <section className="border-b border-primary/15">
+          <p className={`${container} py-12 text-center font-display text-4xl italic text-primary md:text-5xl`}>
             {statement("text")}
           </p>
         </section>
 
-        {/* Tjänster med bild på varje kort */}
+        {/* Tjänster */}
         <section id="tjanster" className="scroll-mt-20 py-24">
-          <div className="mx-auto max-w-6xl px-6">
-            <h2 className="font-display text-4xl font-semibold text-primary md:text-5xl">
-              {services("title")}
-            </h2>
-            <p className="mt-4 max-w-2xl text-lg">{services("lead")}</p>
-            <div className="mt-12 grid gap-8 md:grid-cols-3">
-              {serviceCards.map(({ key, src }) => (
-                <article key={key} className="group overflow-hidden rounded-card bg-surface-dark/60 shadow-card">
-                  <div className="relative aspect-[4/3] overflow-hidden">
-                    <Image
-                      src={src}
-                      alt={img(key)}
-                      fill
-                      sizes="(min-width: 768px) 33vw, 100vw"
-                      className="object-cover transition duration-700 group-hover:scale-105"
-                    />
-                  </div>
-                  <div className="p-7">
-                    <h3 className="font-display text-2xl font-semibold text-primary">
-                      {services(`${key}.title`)}
-                    </h3>
-                    <p className="mt-3 leading-relaxed">{services(`${key}.text`)}</p>
-                  </div>
-                </article>
-              ))}
+          <div className={`${container} ${grid}`}>
+            <div className="md:col-span-12">
+              <h2 className="font-display text-4xl font-semibold text-primary md:text-5xl">
+                {services("title")}
+              </h2>
+              <p className="mt-4 max-w-2xl text-lg">{services("lead")}</p>
             </div>
-            <div className="mt-12 grid gap-6 border-t border-primary/20 pt-8 md:grid-cols-[2fr_1fr]">
-              <div className="space-y-3">
-                <p>
-                  <span className="font-semibold text-primary">{services("requirementsTitle")}: </span>
-                  {services("requirements")}
-                </p>
-                <p>
-                  <span className="font-semibold text-primary">{services("areaTitle")}: </span>
-                  {services("area")}
-                </p>
-              </div>
-              <p className="font-display text-xl font-semibold text-accent-dark md:text-right">
-                {services("price")}
+            {serviceCards.map(({ key, src }) => (
+              <article key={key} className="flex flex-col md:col-span-4">
+                <div className="relative aspect-[4/5] overflow-hidden rounded-card">
+                  <Image
+                    src={src}
+                    alt={img(key)}
+                    fill
+                    sizes="(min-width: 768px) 33vw, 100vw"
+                    className="object-cover"
+                  />
+                </div>
+                <h3 className="mt-6 font-display text-2xl font-semibold text-primary">
+                  {services(`${key}.title`)}
+                </h3>
+                <p className="mt-3 leading-relaxed">{services(`${key}.text`)}</p>
+              </article>
+            ))}
+            <div className="border-t border-primary/20 pt-8 md:col-span-8">
+              <p>
+                <span className="font-semibold text-primary">{services("requirementsTitle")}: </span>
+                {services("requirements")}
+              </p>
+              <p className="mt-3">
+                <span className="font-semibold text-primary">{services("areaTitle")}: </span>
+                {services("area")}
               </p>
             </div>
+            <p className="border-t border-primary/20 pt-8 font-display text-xl font-semibold text-primary md:col-span-4">
+              {services("price")}
+            </p>
           </div>
         </section>
 
         {/* Om mig */}
         <section id="om-mig" className="scroll-mt-20 bg-surface-dark/60 py-24">
-          <div className="mx-auto grid max-w-6xl items-center gap-16 px-6 md:grid-cols-2">
-            <div className="relative">
-              <figure>
-                <div className="relative aspect-[4/5] overflow-hidden rounded-card shadow-card">
-                  <Image
-                    src="/images/jannis.jpg"
-                    alt={about("imageAlt")}
-                    fill
-                    sizes="(min-width: 768px) 50vw, 100vw"
-                    className="object-cover"
-                  />
-                </div>
-                <figcaption className="mt-2 text-sm italic text-ink/60">{about("photoCredit")}</figcaption>
-              </figure>
-              <figure className="absolute -right-4 -bottom-10 hidden aspect-[4/5] w-44 overflow-hidden rounded-card border-4 border-surface shadow-card md:block lg:-right-10 lg:w-52">
+          <div className={`${container} ${grid}`}>
+            <figure className="md:col-span-6">
+              <div className="relative aspect-[4/5] overflow-hidden rounded-card">
                 <Image
-                  src="/images/jannis-spetskal.jpg"
-                  alt={img("aboutPlayful")}
+                  src="/images/jannis.jpg"
+                  alt={about("imageAlt")}
                   fill
-                  sizes="13rem"
+                  sizes="(min-width: 768px) 50vw, 100vw"
                   className="object-cover"
                 />
-              </figure>
-            </div>
-            <div>
+              </div>
+              <figcaption className="mt-2 text-xs italic text-ink/60">{about("photoCredit")}</figcaption>
+            </figure>
+            <div className="md:col-span-6">
               <h2 className="font-display text-4xl font-semibold text-primary md:text-5xl">
                 {about("title")}
               </h2>
               <p className="mt-6 text-lg leading-relaxed">{about("text1")}</p>
               <p className="mt-4 text-lg leading-relaxed">{about("text2")}</p>
-              <blockquote className="relative my-10 pl-14">
-                <span
-                  aria-hidden="true"
-                  className="absolute -top-6 left-0 font-display text-8xl leading-none text-accent"
-                >
-                  &ldquo;
-                </span>
+              <blockquote className="my-10 border-l-2 border-accent pl-6">
                 <p className="font-display text-3xl italic leading-snug text-primary md:text-4xl">
-                  {about("quote")}
+                  &ldquo;{about("quote")}&rdquo;
                 </p>
               </blockquote>
               <p className="text-lg leading-relaxed">{about("text3")}</p>
@@ -203,35 +172,32 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
           </div>
         </section>
 
-        {/* Exempelmeny: konkret innehåll i stället för allmänna ord */}
+        {/* Exempelmeny */}
         <section id="meny" className="scroll-mt-20 bg-primary py-24 text-surface">
-          <div className="mx-auto grid max-w-6xl gap-16 px-6 md:grid-cols-[1fr_1.3fr]">
-            <figure className="relative mx-auto aspect-[4/5] w-full max-w-sm self-start overflow-hidden rounded-card shadow-card md:sticky md:top-24">
-              <Image
-                src="/images/parfait-bord.jpg"
-                alt={menu("imageAlt")}
-                fill
-                sizes="(min-width: 768px) 35vw, 100vw"
-                className="object-cover"
-              />
+          <div className={`${container} ${grid}`}>
+            <figure className="md:col-span-6">
+              <div className="relative aspect-[4/5] overflow-hidden rounded-card md:sticky md:top-24">
+                <Image
+                  src="/images/parfait-bord.jpg"
+                  alt={menu("imageAlt")}
+                  fill
+                  sizes="(min-width: 768px) 50vw, 100vw"
+                  className="object-cover"
+                />
+              </div>
             </figure>
-            <div>
+            <div className="md:col-span-6">
               <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">
                 {menu("eyebrow")}
               </p>
               <h2 className="mt-3 font-display text-4xl font-semibold md:text-5xl">{menu("title")}</h2>
               <p className="mt-5 max-w-prose text-lg text-surface/80">{menu("lead")}</p>
-              <ol className="mt-12 divide-y divide-surface/15 border-y border-surface/15">
-                {courses.map((c, i) => (
-                  <li key={c.name} className="grid grid-cols-[3rem_1fr] gap-4 py-6">
-                    <span className="font-display text-2xl italic text-accent">
-                      {String(i).padStart(2, "0")}
-                    </span>
-                    <div>
-                      <h3 className="font-display text-2xl font-semibold">{c.name}</h3>
-                      <p className="mt-1 text-surface/80">{c.desc}</p>
-                      {c.wine && <p className="mt-2 text-sm italic text-accent">{c.wine}</p>}
-                    </div>
+              <ol className="mt-10 divide-y divide-surface/15 border-y border-surface/15">
+                {courses.map((c) => (
+                  <li key={c.name} className="py-5">
+                    <h3 className="font-display text-2xl font-semibold">{c.name}</h3>
+                    <p className="mt-1 text-surface/80">{c.desc}</p>
+                    {c.wine && <p className="mt-2 text-sm italic text-accent">{c.wine}</p>}
                   </li>
                 ))}
               </ol>
@@ -239,51 +205,54 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
           </div>
         </section>
 
-        {/* Galleri i murverk (masonry) så att bildernas olika format får plats */}
+        {/* Galleri: lika stora rutor i samma grid */}
         <section id="galleri" className="scroll-mt-20 py-24">
-          <div className="mx-auto max-w-6xl px-6">
-            <h2 className="font-display text-4xl font-semibold text-primary md:text-5xl">
+          <div className={`${container} ${grid}`}>
+            <h2 className="font-display text-4xl font-semibold text-primary md:col-span-12 md:text-5xl">
               {galleryT("title")}
             </h2>
-            <div className="mt-12 columns-2 gap-4 md:columns-3">
+            <div className="grid grid-cols-2 gap-8 md:col-span-12 md:grid-cols-4">
               {gallery.map((g) => (
-                <figure key={g.src} className="mb-4 break-inside-avoid overflow-hidden rounded-card">
+                <figure key={g.src} className="relative aspect-[4/5] overflow-hidden rounded-card">
                   <Image
                     src={g.src}
                     alt={g.alt}
-                    width={g.w}
-                    height={g.h}
-                    sizes="(min-width: 768px) 33vw, 50vw"
-                    className="h-auto w-full transition duration-700 hover:scale-105"
+                    fill
+                    sizes="(min-width: 768px) 25vw, 50vw"
+                    className="object-cover"
                   />
                 </figure>
               ))}
             </div>
-            <p className="mt-4 text-sm italic text-ink/60">{galleryT("credit")}</p>
+            <p className="-mt-6 text-xs italic text-ink/60 md:col-span-12">{galleryT("credit")}</p>
           </div>
         </section>
 
         {/* Kontakt */}
-        <section id="kontakt" className="scroll-mt-20 bg-accent py-24 text-primary">
-          <div className="mx-auto max-w-3xl px-6 text-center">
-            <h2 className="font-display text-5xl font-semibold md:text-6xl">{contact("title")}</h2>
-            <p className="mt-5 text-lg">{contact("lead")}</p>
-            <div className="mt-10 flex flex-col items-center gap-3 text-lg font-semibold sm:flex-row sm:justify-center sm:gap-8">
+        <section id="kontakt" className="scroll-mt-20 border-t border-primary/15 py-24">
+          <div className={`${container} ${grid}`}>
+            <div className="md:col-span-6">
+              <h2 className="font-display text-4xl font-semibold text-primary md:text-5xl">
+                {contact("title")}
+              </h2>
+              <p className="mt-5 max-w-prose text-lg">{contact("lead")}</p>
+            </div>
+            <div className="flex flex-col gap-3 text-lg font-semibold text-primary md:col-span-6 md:items-end md:justify-end">
               {site.email && (
-                <a className="underline decoration-2 underline-offset-4" href={`mailto:${site.email}`}>
+                <a className="underline decoration-1 underline-offset-4" href={`mailto:${site.email}`}>
                   {site.email}
                 </a>
               )}
               {site.phone && (
                 <a
-                  className="underline decoration-2 underline-offset-4"
+                  className="underline decoration-1 underline-offset-4"
                   href={`tel:${site.phone.replace(/\s/g, "")}`}
                 >
                   {site.phone}
                 </a>
               )}
+              <p className="text-sm font-normal text-ink/60">{contact("soon")}</p>
             </div>
-            <p className="mt-8 text-sm text-primary/70">{contact("soon")}</p>
           </div>
         </section>
       </main>

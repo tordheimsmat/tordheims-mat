@@ -15,3 +15,4 @@
 - **Rikare sida (kväll 2026-12-18):** Jannis tyckte sidan såg för fattig och AI-genererad ut. Nu: personligt porträtt i heron, citronband med "Sweet, savory, tangy, hearty.", tjänstekort med bild, exempelmeny med viner, galleri i murverk och kontakt på citronbotten.
 - **Bildrättigheter:** all mat är fotad av Jannis, alla porträtt av Amanda Lindgren. Det lånade menykortet togs bort (upphovsrätt).
 - **Pris:** inget minimibelopp och ingen maxgräns för gäster på sidan (ändrat kväll 2026-12-18). Förfrågningar styr tills vidare; färdiga menypaket kan komma senare.
+- **Stramare layout (kväll 2026-12-18):** inga överlappande bilder, nästan raka hörn (2px), inga skuggor, allt i en 12-kolumnersgrid, galleri med lika stora rutor. Statement på svenska: "Sött. Salt. Syrligt. Mustigt."

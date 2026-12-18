@@ -34,7 +34,7 @@ export function Header() {
           <Link
             href="/"
             locale={otherLocale}
-            className="rounded-full border border-primary/30 px-3 py-1 text-primary hover:bg-primary hover:text-surface"
+            className="rounded-card border border-primary/30 px-3 py-1 text-primary hover:bg-primary hover:text-surface"
           >
             {t("language")}
           </Link>
