@@ -12,7 +12,7 @@ const gallery = [
   { src: "/images/ballotine-vin.jpg", alt: "Kycklingballotine med vin jaune-sås och ett glas vitt vin" },
   { src: "/images/parfait.jpg", alt: "Äppel- och kumminparfait med mandelkaka" },
   { src: "/images/pannacotta-vin.jpg", alt: "Gorgonzolapannacotta med päron och ett glas sött vin" },
-  { src: "/images/rabiff-svart.jpg", alt: "Råbiff på svart tallrik, ovanifrån" },
+  { src: "/images/gnudi-bord.jpg", alt: "Ricottagnudi med ett glas rött vin på ett träbord" },
   { src: "/images/ballotine.jpg", alt: "Kycklingballotine på mörk tallrik" },
   { src: "/images/pannacotta.jpg", alt: "Gorgonzolapannacotta på mörk tallrik" },
 ];
@@ -101,14 +101,17 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
 
         {/* Om mig */}
         <section id="om-mig" className="mx-auto grid max-w-6xl scroll-mt-20 items-center gap-12 px-6 py-20 md:grid-cols-2">
-          <figure className="relative aspect-[4/5] overflow-hidden rounded-card shadow-card">
-            <Image
-              src="/images/om-mig.jpg"
-              alt={about("imageAlt")}
-              fill
-              sizes="(min-width: 768px) 50vw, 100vw"
-              className="object-cover"
-            />
+          <figure>
+            <div className="relative aspect-[4/5] overflow-hidden rounded-card shadow-card">
+              <Image
+                src="/images/jannis.jpg"
+                alt={about("imageAlt")}
+                fill
+                sizes="(min-width: 768px) 50vw, 100vw"
+                className="object-cover"
+              />
+            </div>
+            <figcaption className="mt-2 text-sm italic text-charcoal/60">{about("photoCredit")}</figcaption>
           </figure>
           <div>
             <h2 className="font-serif text-4xl text-forest">{about("title")}</h2>

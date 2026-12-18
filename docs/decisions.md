@@ -8,3 +8,4 @@
 - **Språk:** svenska på `/` (ingen automatisk språkväxling efter webbläsaren), engelska på `/en`.
 - **Next.js 16:** middleware heter nu `proxy.ts`. Cache Components är påslaget.
 - **Bilder:** från receptserien "Fine wining på kontoret", foto Jannis Tordheim.
+- **Porträtt:** jannis.jpg i "Om mig", foto Amanda Lindgren (anges under bilden).
