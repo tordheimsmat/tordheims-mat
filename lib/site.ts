@@ -3,10 +3,8 @@
 export const site = {
   name: "Tordheims Mat",
   owner: "Jannis Tordheim",
-  // TODO: fyll i riktiga uppgifter innan sidan går live.
-  email: "",
-  phone: "",
-  orgNr: "",
+  email: "j.tordheim@gmail.com",
+  phone: "+46 76 767 08 87",
   city: "",
   minimumOrderSek: 10000,
   photoCredit: "Foto: Jannis Tordheim",

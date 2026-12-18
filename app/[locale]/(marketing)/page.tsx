@@ -153,7 +153,10 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
             )}
             {site.phone && (
               <p>
-                {contact("phone")}: {site.phone}
+                {contact("phone")}:{" "}
+                <a className="text-forest underline" href={`tel:${site.phone.replace(/\s/g, "")}`}>
+                  {site.phone}
+                </a>
               </p>
             )}
             <p className="text-sm text-charcoal/60">{contact("soon")}</p>

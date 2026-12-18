@@ -11,7 +11,6 @@ export function Footer() {
         <p className="font-serif text-xl text-linen">{site.name}</p>
         <p>
           © {year} {site.name}. {t("rights")}
-          {site.orgNr && ` · ${t("orgNr")} ${site.orgNr}`}
         </p>
       </div>
     </footer>

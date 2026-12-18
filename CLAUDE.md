@@ -32,7 +32,7 @@ npm run build       # produktionsbygge (kontrollerar även att sv/en har samma n
 - Alla ändringar av data via server actions + zod, med enhetligt `{ status, message }`-svar. Publika formulär har rate limiting och honeypot.
 - Alla schemaändringar som tidsstämplade migrationer i `supabase/migrations/`.
 - E-post via en enda `sendEmail()` i `lib/email.ts`; logga i stället för att krascha om den inte är konfigurerad.
-- Företagsuppgifter (namn, kontakt, org.nr) finns bara i `lib/site.ts`.
+- Företagsuppgifter (namn, kontakt) finns bara i `lib/site.ts`.
 - Inga hemligheter i Git; håll `.env.example` uppdaterad.
 - Matbilder: ange alltid "Foto: Jannis Tordheim".
 
