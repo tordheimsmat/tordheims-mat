@@ -4,7 +4,7 @@
 - **Namn:** Tordheims Mat. Ingen logga ännu; namnet sätts i serif-typsnitt som ordmärke.
 - **Färger:** "Aubergine & citron" – aubergine #3D1A2B, citron #CFAE2A, ljus bakgrund #F6F0E6, text #1B1418. Ersatte "Nordisk skog" som kändes för försiktig.
 - **Typsnitt:** Playfair Display (rubriker) och Inter (brödtext, underrubriker och knappar), via next/font. Ändrat 2026-12-18 på Jannis begäran; League Spartan var alternativet.
-- **Tjänster:** Middag hemma hos er, Event på kontoret, samt övriga förfrågningar. Pris efter förfrågan, uppdrag från 10 000 kr.
+- **Tjänster:** Middag hemma hos er, Event på kontoret, samt övriga förfrågningar. Pris efter förfrågan.
 - **Språk:** svenska på `/` (ingen automatisk språkväxling efter webbläsaren), engelska på `/en`.
 - **Next.js 16:** middleware heter nu `proxy.ts`. Cache Components är påslaget.
 - **Bilder:** från receptserien "Fine wining på kontoret", foto Jannis Tordheim.
@@ -14,3 +14,4 @@
 - **Citat:** "Smakfulla minnen är hållbara minnen." lyfts ur brödtexten som magasinscitat (stora citattecken, kursiv).
 - **Rikare sida (kväll 2026-12-18):** Jannis tyckte sidan såg för fattig och AI-genererad ut. Nu: personligt porträtt i heron, citronband med "Sweet, savory, tangy, hearty.", tjänstekort med bild, exempelmeny med viner, galleri i murverk och kontakt på citronbotten.
 - **Bildrättigheter:** all mat är fotad av Jannis, alla porträtt av Amanda Lindgren. Det lånade menykortet togs bort (upphovsrätt).
+- **Pris:** inget minimibelopp och ingen maxgräns för gäster på sidan (ändrat kväll 2026-12-18). Förfrågningar styr tills vidare; färdiga menypaket kan komma senare.

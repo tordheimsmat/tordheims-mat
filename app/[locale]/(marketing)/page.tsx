@@ -35,12 +35,6 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
 
   const courses = menu.raw("courses") as Course[];
 
-  const amount = new Intl.NumberFormat(locale === "sv" ? "sv-SE" : "en-GB", {
-    style: "currency",
-    currency: "SEK",
-    maximumFractionDigits: 0,
-  }).format(site.minimumOrderSek);
-
   const serviceCards = [
     { key: "home", src: "/images/ballotine-vin.jpg" },
     { key: "office", src: "/images/fikabord.jpg" },
@@ -155,7 +149,7 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
                 </p>
               </div>
               <p className="font-display text-xl font-semibold text-accent-dark md:text-right">
-                {services("price", { amount })}
+                {services("price")}
               </p>
             </div>
           </div>
