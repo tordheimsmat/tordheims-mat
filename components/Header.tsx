@@ -15,16 +15,16 @@ export function Header() {
   ];
 
   return (
-    <header className="sticky top-0 z-20 border-b border-linen-dark bg-linen/90 backdrop-blur">
+    <header className="sticky top-0 z-20 border-b border-surface-dark bg-surface/90 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-6 px-6 py-4">
-        <a href="#top" className="font-serif text-2xl font-semibold text-forest">
+        <a href="#top" className="font-display text-2xl font-semibold text-primary">
           {site.name}
         </a>
         <nav className="flex items-center gap-6 text-sm">
           <ul className="hidden items-center gap-6 md:flex">
             {links.map((l) => (
               <li key={l.href}>
-                <a href={l.href} className="hover:text-forest">
+                <a href={l.href} className="hover:text-primary">
                   {l.label}
                 </a>
               </li>
@@ -33,7 +33,7 @@ export function Header() {
           <Link
             href="/"
             locale={otherLocale}
-            className="rounded-full border border-forest/30 px-3 py-1 text-forest hover:bg-forest hover:text-linen"
+            className="rounded-full border border-primary/30 px-3 py-1 text-primary hover:bg-primary hover:text-surface"
           >
             {t("language")}
           </Link>

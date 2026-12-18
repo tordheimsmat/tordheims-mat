@@ -3,17 +3,19 @@
 /*
   Designsystemet: alla färger, typsnitt, rundningar och skuggor definieras HÄR.
   Vill du byta färg på hela sidan ändrar du bara värdena nedan.
-  Palett: "Nordisk skog".
+  
 */
 @theme {
-  --color-forest: #2f4a3a; /* Mörkgrön: huvudfärg, rubriker, knappar */
-  --color-forest-dark: #233a2d;
-  --color-linen: #f5f0e6; /* Linne: bakgrund */
-  --color-linen-dark: #ebe3d4;
-  --color-brass: #b08d57; /* Mässing: accent, detaljer */
-  --color-charcoal: #1e1e1e; /* Kol: brödtext */
+  /* Färger. Namnen beskriver rollen, inte färgen, så att paletten kan bytas här utan att röra resten av koden. */
+  --color-primary: #2f4a3a; /* Huvudfärg: rubriker, knappar, mörka sektioner */
+  --color-primary-dark: #233a2d;
+  --color-surface: #f5f0e6; /* Bakgrund */
+  --color-surface-dark: #ebe3d4;
+  --color-accent: #b08d57; /* Accent: detaljer, citat, priser */
+  --color-ink: #1e1e1e; /* Brödtext */
 
-  --font-serif: var(--font-cormorant), Georgia, serif;
+  /* Typsnitt: Playfair Display för rubriker, Inter för brödtext och knappar. */
+  --font-display: var(--font-playfair), Georgia, serif;
   --font-sans: var(--font-inter), system-ui, sans-serif;
 
   --radius-card: 0.75rem;
@@ -25,7 +27,7 @@ html {
 }
 
 body {
-  background: var(--color-linen);
-  color: var(--color-charcoal);
+  background: var(--color-surface);
+  color: var(--color-ink);
   font-family: var(--font-sans);
 }
