@@ -19,3 +19,4 @@
 
 ## 2026-12-20
 - **Animationer:** Motion (motion.dev) för diskreta in-toningar på startsidan. Bara text animeras: rubriker och textblock tonar in och glider upp ca 28 px en gång när de syns, tjänstekortens texter en i taget. Bilder visas alltid direkt (Jannis 2026-12-20: in-toning av bilder såg ut som långsam laddning). Ingen skalning, inga överlapp, inget som ändrar rutnätet. Besökare med "Minska rörelse" påslaget får bara en ton-in utan förflyttning.
+- **Galleri som bildspel:** Jannis vill kunna svepa mellan matbilderna (inspiration: osmo.supply, details.so m.fl.). Lika stora bilder i en rad som går att svepa (mobil), dra med musen eller scrolla i sidled, plus pilknappar. Raden linjerar med rutnätet till vänster och går ut till skärmkanten till höger. Alla bilder laddas direkt.

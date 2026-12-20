@@ -50,7 +50,9 @@
   },
   "Gallery": {
     "title": "Från köket",
-    "credit": "Foto: Jannis Tordheim"
+    "credit": "Foto: Jannis Tordheim",
+    "prev": "Föregående bild",
+    "next": "Nästa bild"
   },
   "Contact": {
     "title": "Hör av dig",
