@@ -174,32 +174,32 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
           </div>
         </section>
 
-        {/* Exempelmeny */}
-        <section id="meny" className="scroll-mt-20 bg-primary py-24 text-surface">
-          <div className={`${container} ${grid}`}>
-            <figure className="md:col-span-6">
-              <div className="relative aspect-[4/5] overflow-hidden rounded-card md:sticky md:top-24">
+        {/* Exempelmeny: kompakt, så att hela menyn ryms på en skärm på dator */}
+        <section id="meny" className="scroll-mt-20 bg-primary py-16 text-surface">
+          <div className={`${container} ${grid} items-center`}>
+            <figure className="md:col-span-5">
+              <div className="relative aspect-[4/5] overflow-hidden rounded-card">
                 <Image
                   src="/images/parfait-bord.jpg"
                   alt={menu("imageAlt")}
                   fill
-                  sizes="(min-width: 768px) 50vw, 100vw"
+                  sizes="(min-width: 768px) 40vw, 100vw"
                   className="object-cover"
                 />
               </div>
             </figure>
-            <div className="md:col-span-6">
+            <div className="md:col-span-7">
               <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">
                 {menu("eyebrow")}
               </p>
               <h2 className="mt-3 font-display text-4xl font-semibold md:text-5xl">{menu("title")}</h2>
-              <p className="mt-5 max-w-prose text-lg text-surface/80">{menu("lead")}</p>
-              <ol className="mt-10 divide-y divide-surface/15 border-y border-surface/15">
+              <p className="mt-4 max-w-prose text-surface/80">{menu("lead")}</p>
+              <ol className="mt-8 grid grid-cols-1 gap-x-8 gap-y-5 sm:grid-cols-2">
                 {courses.map((c) => (
-                  <li key={c.name} className="py-5">
-                    <h3 className="font-display text-2xl font-semibold">{c.name}</h3>
-                    <p className="mt-1 text-surface/80">{c.desc}</p>
-                    {c.wine && <p className="mt-2 text-sm italic text-accent">{c.wine}</p>}
+                  <li key={c.name} className="border-t border-surface/15 pt-4">
+                    <h3 className="font-display text-xl font-semibold">{c.name}</h3>
+                    <p className="mt-1 text-sm leading-snug text-surface/80">{c.desc}</p>
+                    {c.wine && <p className="mt-1.5 text-xs italic text-accent">{c.wine}</p>}
                   </li>
                 ))}
               </ol>
