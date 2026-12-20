@@ -18,4 +18,4 @@
 - **Stramare layout (kväll 2026-12-18):** inga överlappande bilder, nästan raka hörn (2px), inga skuggor, allt i en 12-kolumnersgrid, galleri med lika stora rutor. Statement på svenska: "Sött. Salt. Syrligt. Mustigt."
 
 ## 2026-12-20
-- **Animationer:** Motion (motion.dev) för diskreta in-toningar på startsidan. Text och bilder tonar in och glider upp 12–16 px en gång när de syns; galleri och tjänstekort kommer en i taget. Ingen skalning, inga överlapp, inget som ändrar rutnätet. Heroporträttet animeras inte (det ska synas direkt). Besökare med "Minska rörelse" påslaget får bara en ton-in utan förflyttning.
+- **Animationer:** Motion (motion.dev) för diskreta in-toningar på startsidan. Bara text animeras: rubriker och textblock tonar in och glider upp ca 28 px en gång när de syns, tjänstekortens texter en i taget. Bilder visas alltid direkt (Jannis 2026-12-20: in-toning av bilder såg ut som långsam laddning). Ingen skalning, inga överlapp, inget som ändrar rutnätet. Besökare med "Minska rörelse" påslaget får bara en ton-in utan förflyttning.

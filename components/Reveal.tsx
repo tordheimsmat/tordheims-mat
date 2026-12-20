@@ -31,14 +31,15 @@ type RevealProps = {
 };
 
 /**
- * Tonar in och låter innehållet glida upp en liten bit, en gång,
+ * Används bara på text. Bilder visas alltid direkt, annars ser det ut som att de laddar långsamt.
+ * Tonar in och låter innehållet glida upp en bit, en gång,
  * när det kommer in i bild. Ändrar aldrig storlek eller läge i rutnätet,
  * så inget överlappar.
  */
-export function Reveal({ children, className, delay = 0, y = 16, onLoad = false }: RevealProps) {
+export function Reveal({ children, className, delay = 0, y = 28, onLoad = false }: RevealProps) {
   const hidden = { opacity: 0, y };
   const shown = { opacity: 1, y: 0 };
-  const transition = { duration: 0.7, ease, delay };
+  const transition = { duration: 0.9, ease, delay };
 
   if (onLoad) {
     return (

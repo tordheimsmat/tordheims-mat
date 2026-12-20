@@ -92,7 +92,7 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
 
         {/* Jannis egna ord om sin smakprofil */}
         <section className="border-b border-primary/15">
-          <Reveal y={0} className={container}>
+          <Reveal className={container}>
             <p className="py-12 text-center font-display text-4xl italic text-primary md:text-5xl">
               {statement("text")}
             </p>
@@ -109,23 +109,24 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
               <p className="mt-4 max-w-2xl text-lg">{services("lead")}</p>
             </Reveal>
             {serviceCards.map(({ key, src }, i) => (
-              <Reveal key={key} delay={i * 0.1} className="md:col-span-4">
-                <article className="flex flex-col">
-                  <div className="relative aspect-[4/5] overflow-hidden rounded-card">
-                    <Image
-                      src={src}
-                      alt={img(key)}
-                      fill
-                      sizes="(min-width: 768px) 33vw, 100vw"
-                      className="object-cover"
-                    />
-                  </div>
+              <article key={key} className="flex flex-col md:col-span-4">
+                <div className="relative aspect-[4/5] overflow-hidden rounded-card">
+                  <Image
+                    src={src}
+                    alt={img(key)}
+                    fill
+                    sizes="(min-width: 768px) 33vw, 100vw"
+                    className="object-cover"
+                  />
+                </div>
+                {/* Bilden syns direkt; bara texten glider fram, kort för kort. */}
+                <Reveal delay={i * 0.12}>
                   <h3 className="mt-6 font-display text-2xl font-semibold text-primary">
                     {services(`${key}.title`)}
                   </h3>
                   <p className="mt-3 leading-relaxed">{services(`${key}.text`)}</p>
-                </article>
-              </Reveal>
+                </Reveal>
+              </article>
             ))}
             <div className="border-t border-primary/20 pt-8 md:col-span-8">
               <p>
@@ -146,20 +147,18 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
         {/* Om mig */}
         <section id="om-mig" className="scroll-mt-20 bg-surface-dark/60 py-24">
           <div className={`${container} ${grid}`}>
-            <Reveal y={0} className="md:col-span-6">
-              <figure>
-                <div className="relative aspect-[4/5] overflow-hidden rounded-card">
-                  <Image
-                    src="/images/jannis.jpg"
-                    alt={about("imageAlt")}
-                    fill
-                    sizes="(min-width: 768px) 50vw, 100vw"
-                    className="object-cover"
-                  />
-                </div>
-                <figcaption className="mt-2 text-xs italic text-ink/60">{about("photoCredit")}</figcaption>
-              </figure>
-            </Reveal>
+            <figure className="md:col-span-6">
+              <div className="relative aspect-[4/5] overflow-hidden rounded-card">
+                <Image
+                  src="/images/jannis.jpg"
+                  alt={about("imageAlt")}
+                  fill
+                  sizes="(min-width: 768px) 50vw, 100vw"
+                  className="object-cover"
+                />
+              </div>
+              <figcaption className="mt-2 text-xs italic text-ink/60">{about("photoCredit")}</figcaption>
+            </figure>
             <Reveal delay={0.1} className="md:col-span-6">
               <h2 className="font-display text-4xl font-semibold text-primary md:text-5xl">
                 {about("title")}
@@ -218,19 +217,16 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
               </h2>
             </Reveal>
             <div className="grid grid-cols-2 gap-8 md:col-span-12 md:grid-cols-4">
-              {gallery.map((g, i) => (
-                // Bilderna i varje rad tonar in en i taget, från vänster.
-                <Reveal key={g.src} delay={(i % 4) * 0.08} y={12}>
-                  <figure className="relative aspect-[4/5] overflow-hidden rounded-card">
-                    <Image
-                      src={g.src}
-                      alt={g.alt}
-                      fill
-                      sizes="(min-width: 768px) 25vw, 50vw"
-                      className="object-cover"
-                    />
-                  </figure>
-                </Reveal>
+              {gallery.map((g) => (
+                <figure key={g.src} className="relative aspect-[4/5] overflow-hidden rounded-card">
+                  <Image
+                    src={g.src}
+                    alt={g.alt}
+                    fill
+                    sizes="(min-width: 768px) 25vw, 50vw"
+                    className="object-cover"
+                  />
+                </figure>
               ))}
             </div>
             <p className="-mt-6 text-xs italic text-ink/60 md:col-span-12">{galleryT("credit")}</p>
