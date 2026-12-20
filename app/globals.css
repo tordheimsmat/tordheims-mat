@@ -13,6 +13,7 @@
   --color-surface-dark: #e7e2d8;
   --color-accent: #c0633a; /* Accent: knappar och detaljer på mörk botten, citattecken */
   --color-accent-dark: #8f3f20; /* Accent som text på ljus botten (läsbarhet) */
+  --color-accent-light: #e3906a; /* Accent som liten text på mörk botten (läsbarhet) */
   --color-ink: #161616; /* Brödtext */
 
   /* Typsnitt: Playfair Display för rubriker, Inter för brödtext och knappar. */
