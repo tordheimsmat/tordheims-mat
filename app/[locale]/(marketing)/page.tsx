@@ -4,6 +4,7 @@ import { setRequestLocale } from "next-intl/server";
 import { use } from "react";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { Reveal } from "@/components/Reveal";
 import { site } from "@/lib/site";
 
 type Course = { name: string; desc: string; wine: string };
@@ -44,8 +45,7 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
   // Alla sektioner använder samma 12-kolumnersgrid, så att kanter och bilder linjerar.
   const container = "mx-auto max-w-6xl px-6";
   const grid = "grid grid-cols-1 gap-x-8 gap-y-10 md:grid-cols-12";
-  const button =
-    "inline-flex items-center justify-center rounded-card px-7 py-3.5 font-semibold transition";
+  const button = "inline-flex items-center justify-center rounded-card px-7 py-3.5 font-semibold transition";
 
   return (
     <>
@@ -54,16 +54,14 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
         {/* Hero */}
         <section className="bg-primary text-surface">
           <div className={`${container} ${grid} items-center py-16 md:py-24`}>
-            <div className="md:col-span-6">
+            <Reveal onLoad className="md:col-span-6">
               <p className="mb-5 text-sm font-semibold uppercase tracking-[0.2em] text-accent">
                 {hero("eyebrow")}
               </p>
               <h1 className="font-display text-5xl font-semibold leading-[1.05] md:text-6xl">
                 {hero("title")}
               </h1>
-              <p className="mt-8 max-w-prose text-lg leading-relaxed text-surface/85">
-                {hero("lead")}
-              </p>
+              <p className="mt-8 max-w-prose text-lg leading-relaxed text-surface/85">{hero("lead")}</p>
               <div className="mt-10 flex flex-wrap gap-4">
                 <a href="#kontakt" className={`${button} bg-accent text-ink hover:brightness-110`}>
                   {hero("cta")}
@@ -75,7 +73,7 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
                   {menu("eyebrow")}
                 </a>
               </div>
-            </div>
+            </Reveal>
             <figure className="md:col-span-6">
               <div className="relative aspect-[4/5] overflow-hidden rounded-card">
                 <Image
@@ -94,36 +92,40 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
 
         {/* Jannis egna ord om sin smakprofil */}
         <section className="border-b border-primary/15">
-          <p className={`${container} py-12 text-center font-display text-4xl italic text-primary md:text-5xl`}>
-            {statement("text")}
-          </p>
+          <Reveal y={0} className={container}>
+            <p className="py-12 text-center font-display text-4xl italic text-primary md:text-5xl">
+              {statement("text")}
+            </p>
+          </Reveal>
         </section>
 
         {/* Tjänster */}
         <section id="tjanster" className="scroll-mt-20 py-24">
           <div className={`${container} ${grid}`}>
-            <div className="md:col-span-12">
+            <Reveal className="md:col-span-12">
               <h2 className="font-display text-4xl font-semibold text-primary md:text-5xl">
                 {services("title")}
               </h2>
               <p className="mt-4 max-w-2xl text-lg">{services("lead")}</p>
-            </div>
-            {serviceCards.map(({ key, src }) => (
-              <article key={key} className="flex flex-col md:col-span-4">
-                <div className="relative aspect-[4/5] overflow-hidden rounded-card">
-                  <Image
-                    src={src}
-                    alt={img(key)}
-                    fill
-                    sizes="(min-width: 768px) 33vw, 100vw"
-                    className="object-cover"
-                  />
-                </div>
-                <h3 className="mt-6 font-display text-2xl font-semibold text-primary">
-                  {services(`${key}.title`)}
-                </h3>
-                <p className="mt-3 leading-relaxed">{services(`${key}.text`)}</p>
-              </article>
+            </Reveal>
+            {serviceCards.map(({ key, src }, i) => (
+              <Reveal key={key} delay={i * 0.1} className="md:col-span-4">
+                <article className="flex flex-col">
+                  <div className="relative aspect-[4/5] overflow-hidden rounded-card">
+                    <Image
+                      src={src}
+                      alt={img(key)}
+                      fill
+                      sizes="(min-width: 768px) 33vw, 100vw"
+                      className="object-cover"
+                    />
+                  </div>
+                  <h3 className="mt-6 font-display text-2xl font-semibold text-primary">
+                    {services(`${key}.title`)}
+                  </h3>
+                  <p className="mt-3 leading-relaxed">{services(`${key}.text`)}</p>
+                </article>
+              </Reveal>
             ))}
             <div className="border-t border-primary/20 pt-8 md:col-span-8">
               <p>
@@ -144,19 +146,21 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
         {/* Om mig */}
         <section id="om-mig" className="scroll-mt-20 bg-surface-dark/60 py-24">
           <div className={`${container} ${grid}`}>
-            <figure className="md:col-span-6">
-              <div className="relative aspect-[4/5] overflow-hidden rounded-card">
-                <Image
-                  src="/images/jannis.jpg"
-                  alt={about("imageAlt")}
-                  fill
-                  sizes="(min-width: 768px) 50vw, 100vw"
-                  className="object-cover"
-                />
-              </div>
-              <figcaption className="mt-2 text-xs italic text-ink/60">{about("photoCredit")}</figcaption>
-            </figure>
-            <div className="md:col-span-6">
+            <Reveal y={0} className="md:col-span-6">
+              <figure>
+                <div className="relative aspect-[4/5] overflow-hidden rounded-card">
+                  <Image
+                    src="/images/jannis.jpg"
+                    alt={about("imageAlt")}
+                    fill
+                    sizes="(min-width: 768px) 50vw, 100vw"
+                    className="object-cover"
+                  />
+                </div>
+                <figcaption className="mt-2 text-xs italic text-ink/60">{about("photoCredit")}</figcaption>
+              </figure>
+            </Reveal>
+            <Reveal delay={0.1} className="md:col-span-6">
               <h2 className="font-display text-4xl font-semibold text-primary md:text-5xl">
                 {about("title")}
               </h2>
@@ -168,7 +172,7 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
                 </p>
               </blockquote>
               <p className="text-lg leading-relaxed">{about("text3")}</p>
-            </div>
+            </Reveal>
           </div>
         </section>
 
@@ -186,7 +190,7 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
                 />
               </div>
             </figure>
-            <div className="md:col-span-6">
+            <Reveal className="md:col-span-6">
               <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">
                 {menu("eyebrow")}
               </p>
@@ -201,27 +205,32 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
                   </li>
                 ))}
               </ol>
-            </div>
+            </Reveal>
           </div>
         </section>
 
         {/* Galleri: lika stora rutor i samma grid */}
         <section id="galleri" className="scroll-mt-20 py-24">
           <div className={`${container} ${grid}`}>
-            <h2 className="font-display text-4xl font-semibold text-primary md:col-span-12 md:text-5xl">
-              {galleryT("title")}
-            </h2>
+            <Reveal className="md:col-span-12">
+              <h2 className="font-display text-4xl font-semibold text-primary md:text-5xl">
+                {galleryT("title")}
+              </h2>
+            </Reveal>
             <div className="grid grid-cols-2 gap-8 md:col-span-12 md:grid-cols-4">
-              {gallery.map((g) => (
-                <figure key={g.src} className="relative aspect-[4/5] overflow-hidden rounded-card">
-                  <Image
-                    src={g.src}
-                    alt={g.alt}
-                    fill
-                    sizes="(min-width: 768px) 25vw, 50vw"
-                    className="object-cover"
-                  />
-                </figure>
+              {gallery.map((g, i) => (
+                // Bilderna i varje rad tonar in en i taget, från vänster.
+                <Reveal key={g.src} delay={(i % 4) * 0.08} y={12}>
+                  <figure className="relative aspect-[4/5] overflow-hidden rounded-card">
+                    <Image
+                      src={g.src}
+                      alt={g.alt}
+                      fill
+                      sizes="(min-width: 768px) 25vw, 50vw"
+                      className="object-cover"
+                    />
+                  </figure>
+                </Reveal>
               ))}
             </div>
             <p className="-mt-6 text-xs italic text-ink/60 md:col-span-12">{galleryT("credit")}</p>
@@ -231,12 +240,12 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
         {/* Kontakt */}
         <section id="kontakt" className="scroll-mt-20 border-t border-primary/15 py-24">
           <div className={`${container} ${grid}`}>
-            <div className="md:col-span-6">
+            <Reveal className="md:col-span-6">
               <h2 className="font-display text-4xl font-semibold text-primary md:text-5xl">
                 {contact("title")}
               </h2>
               <p className="mt-5 max-w-prose text-lg">{contact("lead")}</p>
-            </div>
+            </Reveal>
             <div className="flex flex-col gap-3 text-lg font-semibold text-primary md:col-span-6 md:items-end md:justify-end">
               {site.email && (
                 <a className="underline decoration-1 underline-offset-4" href={`mailto:${site.email}`}>
