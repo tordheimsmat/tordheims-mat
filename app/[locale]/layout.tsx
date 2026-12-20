@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Gloock, Hanken_Grotesk } from "next/font/google";
+import { Archivo, Source_Serif_4 } from "next/font/google";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -8,13 +8,14 @@ import { routing } from "@/i18n/routing";
 import "../globals.css";
 
 // Typsnitten laddas här och får CSS-variabler. Själva valet görs i globals.css.
-const heading = Gloock({
+// Archivo laddas med bredd-axeln (wdth) så att vi kan göra den smal (condensed).
+const heading = Archivo({
   variable: "--font-heading",
   subsets: ["latin"],
-  weight: "400",
+  axes: ["wdth"],
 });
 
-const body = Hanken_Grotesk({
+const body = Source_Serif_4({
   variable: "--font-body",
   subsets: ["latin"],
   style: ["normal", "italic"],
