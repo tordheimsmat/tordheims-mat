@@ -170,7 +170,6 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
                 </p>
               </blockquote>
               <p className="text-lg leading-relaxed">{about("food2")}</p>
-              <p className="mt-4 text-lg leading-relaxed">{about("food3")}</p>
             </div>
           </div>
         </section>
