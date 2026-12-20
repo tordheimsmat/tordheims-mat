@@ -50,9 +50,7 @@
   },
   "Gallery": {
     "title": "From the kitchen",
-    "credit": "Photo: Jannis Tordheim",
-    "prev": "Previous image",
-    "next": "Next image"
+    "credit": "Photo: Jannis Tordheim"
   },
   "Contact": {
     "title": "Get in touch",

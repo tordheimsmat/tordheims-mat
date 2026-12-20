@@ -3,14 +3,13 @@ import { useTranslations } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { use } from "react";
 import { Footer } from "@/components/Footer";
-import { GallerySlider } from "@/components/GallerySlider";
 import { Header } from "@/components/Header";
 import { Reveal } from "@/components/Reveal";
 import { site } from "@/lib/site";
 
 type Course = { name: string; desc: string; wine: string };
 
-// Galleriet: åtta lika stora bilder i ett bildspel som går att svepa i sidled.
+// Galleriet: åtta bilder i lika stora rutor.
 const gallery = [
   { src: "/images/kolsvart.jpg", alt: "Kolsvart rätt med bränd kål på en rostbrun tallrik" },
   { src: "/images/rabiff-vit.jpg", alt: "Råbiff med dragonmajonnäs på vit tallrik" },
@@ -209,21 +208,29 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
           </div>
         </section>
 
-        {/* Galleri: bildspel som går att svepa och dra i sidled */}
+        {/* Galleri: lika stora rutor i samma grid */}
         <section id="galleri" className="scroll-mt-20 py-24">
-          <GallerySlider
-            items={gallery}
-            prevLabel={galleryT("prev")}
-            nextLabel={galleryT("next")}
-            heading={
-              <Reveal>
-                <h2 className="font-display text-4xl font-semibold text-primary md:text-5xl">
-                  {galleryT("title")}
-                </h2>
-              </Reveal>
-            }
-          />
-          <p className={`${container} mt-4 text-xs italic text-ink/60`}>{galleryT("credit")}</p>
+          <div className={`${container} ${grid}`}>
+            <Reveal className="md:col-span-12">
+              <h2 className="font-display text-4xl font-semibold text-primary md:text-5xl">
+                {galleryT("title")}
+              </h2>
+            </Reveal>
+            <div className="grid grid-cols-2 gap-8 md:col-span-12 md:grid-cols-4">
+              {gallery.map((g) => (
+                <figure key={g.src} className="relative aspect-[4/5] overflow-hidden rounded-card">
+                  <Image
+                    src={g.src}
+                    alt={g.alt}
+                    fill
+                    sizes="(min-width: 768px) 25vw, 50vw"
+                    className="object-cover"
+                  />
+                </figure>
+              ))}
+            </div>
+            <p className="-mt-6 text-xs italic text-ink/60 md:col-span-12">{galleryT("credit")}</p>
+          </div>
         </section>
 
         {/* Kontakt */}
