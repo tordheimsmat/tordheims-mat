@@ -17,3 +17,9 @@
 - **Pris:** inget minimibelopp och ingen maxgräns för gäster på sidan (ändrat kväll 2026-12-18). Förfrågningar styr tills vidare; färdiga menypaket kan komma senare.
 - **Stramare layout (kväll 2026-12-18):** inga överlappande bilder, nästan raka hörn (2px), inga skuggor, allt i en 12-kolumnersgrid, galleri med lika stora rutor. Statement på svenska: "Sött. Salt. Syrligt. Mustigt."
 - **Inte grekisk mat (2026-12-20):** Jannis lagar skandinaviskt med influenser, inte grekisk mat. Heron och metabeskrivningen leder med skandinavisk matlagning; pappans grekiska bakgrund nämns bara i "Om mig".
+
+## 2026-12-20: Startsidans SEO-text inlagd
+Texten från dokumentet "Startsidan: färdig text (svenska)" ligger nu på startsidan, med H1 "Privat kock i Stockholm",
+nya avsnitt (Så går det till, kök, pris, område, Vanliga frågor) och ny sidtitel och metabeskrivning.
+Avvikelser: inget "vi" (jag-form), Medelhavet nämns bara i brödtexten och inte i rubriker eller metabeskrivning
+(Jannis lagar inte grekisk mat), och länkar till sidor som inte finns än är utelämnade.

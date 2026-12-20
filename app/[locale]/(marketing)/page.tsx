@@ -7,6 +7,8 @@ import { Header } from "@/components/Header";
 import { site } from "@/lib/site";
 
 type Course = { name: string; desc: string; wine: string };
+type Step = { title: string; text: string };
+type Faq = { q: string; a: string };
 
 // Galleriet: åtta bilder i lika stora rutor.
 const gallery = [
@@ -31,9 +33,14 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
   const menu = useTranslations("Menu");
   const galleryT = useTranslations("Gallery");
   const contact = useTranslations("Contact");
+  const process = useTranslations("Process");
+  const practical = useTranslations("Practical");
+  const faq = useTranslations("Faq");
   const img = useTranslations("Images");
 
   const courses = menu.raw("courses") as Course[];
+  const steps = process.raw("steps") as Step[];
+  const faqs = faq.raw("items") as Faq[];
 
   const serviceCards = [
     { key: "home", src: "/images/ballotine-vin.jpg" },
@@ -64,6 +71,7 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
               <p className="mt-8 max-w-prose text-lg leading-relaxed text-surface/85">
                 {hero("lead")}
               </p>
+              <p className="mt-4 font-display text-xl italic text-surface">{hero("tagline")}</p>
               <div className="mt-10 flex flex-wrap gap-4">
                 <a href="#kontakt" className={`${button} bg-accent text-ink hover:brightness-110`}>
                   {hero("cta")}
@@ -102,12 +110,9 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
         {/* Tjänster */}
         <section id="tjanster" className="scroll-mt-20 py-24">
           <div className={`${container} ${grid}`}>
-            <div className="md:col-span-12">
-              <h2 className="font-display text-4xl font-semibold text-primary md:text-5xl">
-                {services("title")}
-              </h2>
-              <p className="mt-4 max-w-2xl text-lg">{services("lead")}</p>
-            </div>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent-dark md:col-span-12">
+              {services("eyebrow")}
+            </p>
             {serviceCards.map(({ key, src }) => (
               <article key={key} className="flex flex-col md:col-span-4">
                 <div className="relative aspect-[4/5] overflow-hidden rounded-card">
@@ -119,25 +124,19 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
                     className="object-cover"
                   />
                 </div>
-                <h3 className="mt-6 font-display text-2xl font-semibold text-primary">
-                  {services(`${key}.title`)}
-                </h3>
+                {key === "other" ? (
+                  <h3 className="mt-6 font-display text-2xl font-semibold text-primary">
+                    {services(`${key}.title`)}
+                  </h3>
+                ) : (
+                  <h2 className="mt-6 font-display text-2xl font-semibold text-primary">
+                    {services(`${key}.title`)}
+                  </h2>
+                )}
                 <p className="mt-3 leading-relaxed">{services(`${key}.text`)}</p>
+                <p className="mt-3 leading-relaxed">{services(`${key}.text2`)}</p>
               </article>
             ))}
-            <div className="border-t border-primary/20 pt-8 md:col-span-8">
-              <p>
-                <span className="font-semibold text-primary">{services("requirementsTitle")}: </span>
-                {services("requirements")}
-              </p>
-              <p className="mt-3">
-                <span className="font-semibold text-primary">{services("areaTitle")}: </span>
-                {services("area")}
-              </p>
-            </div>
-            <p className="border-t border-primary/20 pt-8 font-display text-xl font-semibold text-primary md:col-span-4">
-              {services("price")}
-            </p>
           </div>
         </section>
 
@@ -160,14 +159,18 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
               <h2 className="font-display text-4xl font-semibold text-primary md:text-5xl">
                 {about("title")}
               </h2>
-              <p className="mt-6 text-lg leading-relaxed">{about("text1")}</p>
-              <p className="mt-4 text-lg leading-relaxed">{about("text2")}</p>
+              <p className="mt-6 text-lg leading-relaxed">{about("text")}</p>
+              <h2 className="mt-14 font-display text-3xl font-semibold text-primary md:text-4xl">
+                {about("foodTitle")}
+              </h2>
+              <p className="mt-6 text-lg leading-relaxed">{about("food1")}</p>
               <blockquote className="my-10 border-l-2 border-accent pl-6">
                 <p className="font-display text-3xl italic leading-snug text-primary md:text-4xl">
                   &ldquo;{about("quote")}&rdquo;
                 </p>
               </blockquote>
-              <p className="text-lg leading-relaxed">{about("text3")}</p>
+              <p className="text-lg leading-relaxed">{about("food2")}</p>
+              <p className="mt-4 text-lg leading-relaxed">{about("food3")}</p>
             </div>
           </div>
         </section>
@@ -205,6 +208,59 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
           </div>
         </section>
 
+        {/* Så går det till: fyra steg i fyra lika breda kolumner */}
+        <section id="sa-gar-det-till" className="scroll-mt-20 py-24">
+          <div className={`${container} ${grid}`}>
+            <h2 className="font-display text-4xl font-semibold text-primary md:col-span-12 md:text-5xl">
+              {process("title")}
+            </h2>
+            <ol className="grid grid-cols-1 gap-8 md:col-span-12 md:grid-cols-4">
+              {steps.map((step, i) => (
+                <li key={step.title} className="border-t-2 border-primary pt-6">
+                  <span className="font-display text-5xl text-accent-dark">{i + 1}</span>
+                  <h3 className="mt-4 text-lg font-semibold text-primary">{step.title}</h3>
+                  <p className="mt-2 leading-relaxed">{step.text}</p>
+                </li>
+              ))}
+            </ol>
+            <p className="font-semibold text-primary md:col-span-12">{process("booking")}</p>
+          </div>
+        </section>
+
+        {/* Praktiskt: kök, pris och område i tre kolumner */}
+        <section className="bg-surface-dark/60 py-24">
+          <div className={`${container} ${grid}`}>
+            <div className="md:col-span-4">
+              <h2 className="font-display text-2xl font-semibold text-primary">
+                {practical("kitchenTitle")}
+              </h2>
+              <ul className="mt-4 space-y-2 leading-relaxed">
+                <li>
+                  <span className="font-semibold text-primary">{practical("mustLabel")}</span>{" "}
+                  {practical("must")}
+                </li>
+                <li>
+                  <span className="font-semibold text-primary">{practical("niceLabel")}</span>{" "}
+                  {practical("nice")}
+                </li>
+              </ul>
+              <p className="mt-4 leading-relaxed">{practical("kitchenNote")}</p>
+            </div>
+            <div className="md:col-span-4">
+              <h2 className="font-display text-2xl font-semibold text-primary">
+                {practical("priceTitle")}
+              </h2>
+              <p className="mt-4 leading-relaxed">{practical("price")}</p>
+            </div>
+            <div className="md:col-span-4">
+              <h2 className="font-display text-2xl font-semibold text-primary">
+                {practical("areaTitle")}
+              </h2>
+              <p className="mt-4 leading-relaxed">{practical("area")}</p>
+            </div>
+          </div>
+        </section>
+
         {/* Galleri: lika stora rutor i samma grid */}
         <section id="galleri" className="scroll-mt-20 py-24">
           <div className={`${container} ${grid}`}>
@@ -225,6 +281,28 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
               ))}
             </div>
             <p className="-mt-6 text-xs italic text-ink/60 md:col-span-12">{galleryT("credit")}</p>
+          </div>
+        </section>
+
+        {/* Vanliga frågor: <details> öppnas och stängs utan JavaScript */}
+        <section id="fragor" className="scroll-mt-20 border-t border-primary/15 py-24">
+          <div className={`${container} ${grid}`}>
+            <h2 className="font-display text-4xl font-semibold text-primary md:col-span-4 md:text-5xl">
+              {faq("title")}
+            </h2>
+            <div className="divide-y divide-primary/15 border-y border-primary/15 md:col-span-8">
+              {faqs.map((item) => (
+                <details key={item.q} className="group py-5">
+                  <summary className="flex cursor-pointer list-none items-start justify-between gap-6 text-lg font-semibold text-primary">
+                    <h3>{item.q}</h3>
+                    <span aria-hidden className="text-2xl leading-none text-accent-dark group-open:rotate-45">
+                      +
+                    </span>
+                  </summary>
+                  <p className="mt-3 max-w-prose leading-relaxed">{item.a}</p>
+                </details>
+              ))}
+            </div>
           </div>
         </section>
 
@@ -252,6 +330,7 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
                 </a>
               )}
               <p className="text-sm font-normal text-ink/60">{contact("soon")}</p>
+              <p className="text-xs font-normal italic text-ink/60">{contact("credits")}</p>
             </div>
           </div>
         </section>

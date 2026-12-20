@@ -11,7 +11,8 @@ export function Header() {
     { href: "#tjanster", label: t("services") },
     { href: "#om-mig", label: t("about") },
     { href: "#meny", label: t("menu") },
-    { href: "#galleri", label: t("gallery") },
+    { href: "#sa-gar-det-till", label: t("process") },
+    { href: "#fragor", label: t("faq") },
     { href: "#kontakt", label: t("contact") },
   ];
 

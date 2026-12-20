@@ -1,7 +1,7 @@
 {
   "Meta": {
-    "title": "Tordheims Mat – privatkock för företag och hem",
-    "description": "Modern skandinavisk matlagning med oväntade kombinationer. Middagar hemma och event på kontoret, lagade på plats av kocken Jannis Tordheim."
+    "title": "Privat kock i Stockholm | Tordheims Mat",
+    "description": "Privat kock i Stockholm som lagar middagen hemma hos er eller på kontoret. Skandinavisk mat med en oväntad touch. Boka två veckor innan."
   },
   "Nav": {
     "services": "Tjänster",
@@ -9,42 +9,44 @@
     "menu": "Meny",
     "gallery": "Galleri",
     "contact": "Kontakt",
-    "language": "English"
+    "language": "English",
+    "faq": "Frågor",
+    "process": "Så funkar det"
   },
   "Hero": {
     "eyebrow": "Privatkock · Event · Företag",
-    "title": "Solens mat i skandinavisk, modern tolkning",
-    "lead": "Jag lagar restaurangmat hemma hos er eller på kontoret. Skandinavisk matlagning med influenser från omvärlden och oväntade kombinationer i varje rätt.",
+    "title": "Privat kock i Stockholm",
+    "lead": "Jag heter Jannis Tordheim och är privat kock i Stockholm. Jag lagar middagen hemma hos er eller på kontoret, för företag och sällskap som vill äta riktigt bra utan att lämna bordet.",
+    "tagline": "Skandinaviska råvaror. Rena smaker med en oväntad touch.",
     "cta": "Skicka en förfrågan",
     "secondary": "Se tjänsterna"
   },
   "Services": {
-    "title": "Tjänster",
-    "lead": "Det mesta förbereds i mitt kök. På plats färdigställer och serverar jag, så att ni kan fokusera på gästerna.",
+    "eyebrow": "Tjänster",
     "home": {
       "title": "Middag hemma hos er",
-      "text": "En flerrättersmiddag i ert eget kök, för födelsedagen, jubileet eller bara för att. Jag tar hand om allt från meny till servering."
+      "text": "Ni bjuder in. Jag lagar maten. Det mesta förbereder jag i förväg, sedan gör jag klart det i ert kök. Ni får en kock hemma för en kväll och kan vara med era gäster i stället för vid spisen.",
+      "text2": "Passar när ni vill bjuda kunder, kollegor eller vänner på något utöver det vanliga."
     },
     "office": {
       "title": "Event på kontoret",
-      "text": "Fine dining på jobbet: kundmiddagar, kickoffs och teamkvällar. Vill ni ha vin till maten sätter jag ihop en meny med vinparning."
+      "text": "Har ert kontor ett kök med spis, ugn, kyl och frys? Då kan jag laga middagen där. En kundmiddag, en teammiddag eller en kväll med styrelsen, i era egna lokaler.",
+      "text2": "Ingen restaurang att boka. Maten kommer till er."
     },
     "other": {
       "title": "Något annat i tankarna?",
-      "text": "Jag tar gärna emot andra förfrågningar. Hör av er, jag är alltid öppen för att diskutera upplägget."
-    },
-    "requirementsTitle": "Det här behövs på plats",
-    "requirements": "Spis, ugn, kyl och frys. Har ni även porslin, bestick, glas och diskmaskin är det ett plus.",
-    "areaTitle": "Var",
-    "area": "Stockholm med omnejd, men jag åker gärna runt i hela landet. Vid längre avstånd tillkommer ersättning för resa och eventuell övernattning.",
-    "price": "Pris efter förfrågan"
+      "text": "Kanske en matlagningskurs för teamet, eller något helt annat. Hör av dig.",
+      "text2": "Jag är alltid öppen för att diskutera upplägget."
+    }
   },
   "About": {
     "title": "Om mig",
-    "text1": "Jag heter Jannis Tordheim och har jobbat som kock i snart tio år, som kökschef, dessertkock och privatkock.",
-    "text2": "Min pappa kommer från Grekland, och hemma har maten alltid stått i centrum. Det är runt matbordet relationer och minnen skapas.",
+    "text": "Jag har jobbat som kock i tio år: som kökschef, dessertkock och privatkock. I dag jobbar jag ensam. Inget team, inga mellanhänder. Det är jag som planerar, lagar och står i ert kök.",
+    "foodTitle": "Min mat: skandinavisk med en oväntad touch",
+    "food1": "Min pappa kommer från Grekland. Hemma har maten alltid stått i centrum. Det är runt matbordet relationer och minnen skapas.",
     "quote": "Smakfulla minnen är hållbara minnen.",
-    "text3": "Jag tror på rena smaker med en oväntad touch. Jag lagar skandinaviskt med influenser från omvärlden, främst Medelhavet, och min smakprofil drar mer åt det syrliga än det rustika.",
+    "food2": "Jag lagar skandinavisk mat med influenser från omvärlden, främst Medelhavet. Rena smaker med en oväntad touch. Hellre syrligt än rustikt. Sött, salt, syrligt och mustigt, gärna på samma tallrik.",
+    "food3": "Några rätter jag lagat: råbiff med vinägrett på ugnsbakad lök. Ricottagnudi med koleldad tomatbuljong. Kycklingballotine med räkmousseline, vin jaune- och murkelsås.",
     "imageAlt": "Jannis Tordheim i kockrock med armarna i kors",
     "photoCredit": "Foto: Amanda Lindgren"
   },
@@ -53,11 +55,12 @@
     "credit": "Foto: Jannis Tordheim"
   },
   "Contact": {
-    "title": "Hör av dig",
-    "lead": "Berätta vad ni planerar, när och för hur många, så återkommer jag med ett förslag.",
+    "title": "Skicka en förfrågan",
+    "lead": "Berätta datum, antal gäster och var middagen ska vara. Nämn allergier och specialkost direkt. Jag återkommer med ett förslag.",
     "soon": "Kontaktformuläret kommer i nästa version av sidan.",
     "email": "E-post",
-    "phone": "Telefon"
+    "phone": "Telefon",
+    "credits": "Foto: Jannis Tordheim (matbilder) · Amanda Lindgren (porträtt)"
   },
   "Footer": {
     "rights": "Alla rättigheter förbehållna."
@@ -110,5 +113,68 @@
     "home": "Kycklingballotine och ett glas vitt vin på ett dukat bord",
     "office": "Fikabord med kaffe, tårta och kakor på betongbord",
     "other": "Filopaj toppad med dill och krasse"
+  },
+  "Process": {
+    "title": "Så går det till",
+    "steps": [
+      {
+        "title": "Ni skickar en förfrågan.",
+        "text": "Datum, antal gäster, plats och eventuella allergier eller specialkost."
+      },
+      {
+        "title": "Jag föreslår en meny.",
+        "text": "Allergener anger jag alltid för varje rätt."
+      },
+      {
+        "title": "Jag förbereder.",
+        "text": "Så mycket som möjligt är klart innan jag kommer."
+      },
+      {
+        "title": "Middagen.",
+        "text": "På plats värmer jag, gör klart och lagar det som ska lagas där. Upp till 15 gäster serverar jag själv. Efteråt städar jag efter mig i köket."
+      }
+    ],
+    "booking": "Boka minst två veckor innan. Ändringar behöver jag senast fyra dagar före middagen."
+  },
+  "Practical": {
+    "kitchenTitle": "Det här behöver finnas i köket",
+    "mustLabel": "Måste finnas:",
+    "must": "spis, ugn, kyl och frys.",
+    "niceLabel": "Bra om det finns:",
+    "nice": "porslin, bestick, glas och diskmaskin.",
+    "kitchenNote": "Osäker på ert kök? Skriv vad som finns i förfrågan, så återkommer jag.",
+    "priceTitle": "Vad kostar en privat kock i Stockholm?",
+    "price": "Priset beror på antal gäster, meny och plats, så jag sätter det efter er förfrågan. Drycken köper ni själva. Vill ni ha vinförslag hjälper jag gärna till, mot en kostnad eftersom det är arbetstid.",
+    "areaTitle": "Privat kock i Stockholm och hela Sverige",
+    "area": "Jag utgår från Stockholm och tar uppdrag i hela Stockholmsområdet. Längre bort går också bra, jag har bil. Vid längre avstånd står ni för resa och eventuell övernattning."
+  },
+  "Faq": {
+    "title": "Vanliga frågor",
+    "items": [
+      {
+        "q": "Hur många gäster kan du laga mat för?",
+        "a": "Det beror på kök, meny och upplägg, så berätta hur många ni är när ni hör av er. Upp till 15 gäster serverar jag själv. Är ni fler ordnar ni serveringspersonal, så kan jag fokusera på maten."
+      },
+      {
+        "q": "Lagar du maten i vårt kök?",
+        "a": "Ja, men så mycket som möjligt förbereder jag i förväg. På plats värmer jag, gör klart och lagar det som behöver lagas där. Köket behöver ha spis, ugn, kyl och frys. Porslin, bestick, glas och diskmaskin är ett plus. Jag diskar min egen utrustning och städar efter mig."
+      },
+      {
+        "q": "Tar du uppdrag utanför Stockholm?",
+        "a": "Ja. Jag utgår från Stockholm och tar uppdrag i hela Stockholmsområdet, men åker gärna längre. Jag har bil. Vid längre avstånd står ni för resa och eventuell övernattning. Skriv ort och datum i förfrågan, så återkommer jag med ett upplägg."
+      },
+      {
+        "q": "Vad kostar det att boka dig?",
+        "a": "Priset sätts efter er förfrågan, eftersom det beror på antal gäster, meny och plats. Drycken köper ni själva. Vinförslag kan jag ge mot en kostnad, eftersom det räknas som arbetstid. Resa och övernattning utanför Stockholm tillkommer."
+      },
+      {
+        "q": "Kan du anpassa menyn efter allergier och specialkost?",
+        "a": "Ja, självklart. All typ av specialkost går att lösa, men jag behöver veta vad det gäller när ni bokar. I menyförslaget anger jag alltid allergener för varje rätt, så att alla vet vad de äter. Skriv allergier och önskemål direkt i förfrågan."
+      },
+      {
+        "q": "Hur långt i förväg behöver vi boka?",
+        "a": "Boka minst två veckor innan. Då hinner jag ta fram en meny, köpa råvaror och förbereda det mesta. Ändringar, till exempel i antal gäster eller specialkost, behöver jag senast fyra dagar före middagen. Skicka en förfrågan med datum, så ser jag om det passar."
+      }
+    ]
   }
 }
