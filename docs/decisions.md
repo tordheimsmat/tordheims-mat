@@ -16,3 +16,4 @@
 - **Bildrättigheter:** all mat är fotad av Jannis, alla porträtt av Amanda Lindgren. Det lånade menykortet togs bort (upphovsrätt).
 - **Pris:** inget minimibelopp och ingen maxgräns för gäster på sidan (ändrat kväll 2026-12-18). Förfrågningar styr tills vidare; färdiga menypaket kan komma senare.
 - **Stramare layout (kväll 2026-12-18):** inga överlappande bilder, nästan raka hörn (2px), inga skuggor, allt i en 12-kolumnersgrid, galleri med lika stora rutor. Statement på svenska: "Sött. Salt. Syrligt. Mustigt."
+- **Inte grekisk mat (2026-12-20):** Jannis lagar skandinaviskt med influenser, inte grekisk mat. Heron och metabeskrivningen leder med skandinavisk matlagning; pappans grekiska bakgrund nämns bara i "Om mig".
