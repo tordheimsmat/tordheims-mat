@@ -130,7 +130,7 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
         {/* Tjänster */}
         <section id="tjanster" className="scroll-mt-20 py-24">
           <div className={`${container} ${grid}`}>
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent-dark md:col-span-12">
+            <p className="text-center text-sm font-semibold uppercase tracking-[0.2em] text-accent-dark md:col-span-12">
               {services("eyebrow")}
             </p>
             {serviceCards.map(({ key, src }, i) => (
@@ -166,7 +166,7 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
         {/* Om mig: rubrik, triptyk med tre porträtt, och texten under i två kolumner */}
         <section id="om-mig" className="scroll-mt-20 bg-surface-dark/60 py-24">
           <div className={`${container} ${grid}`}>
-            <h2 className="font-display text-4xl font-semibold text-primary md:col-span-12 md:text-5xl">
+            <h2 className="text-center font-display text-4xl font-semibold text-primary md:col-span-12 md:text-5xl">
               {about("title")}
             </h2>
             <figure className="md:col-span-12">
@@ -187,7 +187,8 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
                 {about("foodTitle")}
               </h2>
               <p className="mt-6 text-lg leading-relaxed">{about("food1")}</p>
-              <blockquote className="my-10 border-l-2 border-accent pl-6">
+              <blockquote className="my-12 text-center">
+                <span aria-hidden className="mx-auto mb-6 block h-px w-16 bg-accent" />
                 <p className="font-display text-3xl italic leading-snug text-primary md:text-4xl">
                   &ldquo;{about("quote")}&rdquo;
                 </p>
@@ -233,7 +234,7 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
         {/* Så går det till: fyra steg i fyra lika breda kolumner */}
         <section id="sa-gar-det-till" className="scroll-mt-20 py-24">
           <div className={`${container} ${grid}`}>
-            <h2 className="font-display text-4xl font-semibold text-primary md:col-span-12 md:text-5xl">
+            <h2 className="text-center font-display text-4xl font-semibold text-primary md:col-span-12 md:text-5xl">
               {process("title")}
             </h2>
             <ol className="grid grid-cols-1 gap-8 md:col-span-12 md:grid-cols-4">
@@ -286,7 +287,7 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
         {/* Galleri: lika stora rutor i samma grid */}
         <section id="galleri" className="scroll-mt-20 py-24">
           <div className={`${container} ${grid}`}>
-            <h2 className="font-display text-4xl font-semibold text-primary md:col-span-12 md:text-5xl">
+            <h2 className="text-center font-display text-4xl font-semibold text-primary md:col-span-12 md:text-5xl">
               {galleryT("title")}
             </h2>
             <div className="grid grid-cols-2 gap-8 md:col-span-12 md:grid-cols-4">
@@ -309,10 +310,10 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
         {/* Vanliga frågor: <details> öppnas och stängs utan JavaScript */}
         <section id="fragor" className="scroll-mt-20 border-t border-primary/15 py-24">
           <div className={`${container} ${grid}`}>
-            <h2 className="font-display text-4xl font-semibold text-primary md:col-span-4 md:text-5xl">
+            <h2 className="text-center font-display text-4xl font-semibold text-primary md:col-span-12 md:text-5xl">
               {faq("title")}
             </h2>
-            <div className="divide-y divide-primary/15 border-y border-primary/15 md:col-span-8">
+            <div className="divide-y divide-primary/15 border-y border-primary/15 md:col-span-8 md:col-start-3">
               {faqs.map((item) => (
                 <details key={item.q} className="group py-5">
                   <summary className="flex cursor-pointer list-none items-start justify-between gap-6 text-lg font-semibold text-primary">
@@ -331,13 +332,13 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
         {/* Kontakt */}
         <section id="kontakt" className="scroll-mt-20 border-t border-primary/15 py-24">
           <div className={`${container} ${grid}`}>
-            <Reveal className="md:col-span-6">
+            <Reveal className="text-center md:col-span-12">
               <h2 className="font-display text-4xl font-semibold text-primary md:text-5xl">
                 {contact("title")}
               </h2>
-              <p className="mt-5 max-w-prose text-lg">{contact("lead")}</p>
+              <p className="mx-auto mt-5 max-w-prose text-lg">{contact("lead")}</p>
             </Reveal>
-            <div className="flex flex-col gap-3 text-lg font-semibold text-primary md:col-span-6 md:items-end md:justify-end">
+            <div className="flex flex-col gap-3 text-lg font-semibold text-primary items-center md:col-span-12">
               {site.email && (
                 <a className="underline decoration-1 underline-offset-4" href={`mailto:${site.email}`}>
                   {site.email}
@@ -360,12 +361,12 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
         <section className="border-t border-primary/15 py-24">
           <div className={`${container} ${grid}`}>
             <Reveal className="md:col-span-12">
-              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent-dark">
+              <p className="text-center text-sm font-semibold uppercase tracking-[0.2em] text-accent-dark">
                 {more("eyebrow")}
               </p>
             </Reveal>
             {/* Hembakat: fem bilder i en rad, texten under */}
-            <div className="grid grid-cols-2 gap-4 md:col-span-12 md:grid-cols-5">
+            <div className="grid grid-cols-5 gap-2 md:col-span-12 md:gap-4">
               {bakingImages.map((src, i) => (
                 <div key={src} className="relative aspect-[4/5] overflow-hidden rounded-card">
                   <Image
@@ -379,7 +380,7 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
               ))}
             </div>
             <p className="-mt-8 text-xs italic text-ink/60 md:col-span-12">{more("credit")}</p>
-            <Reveal className="max-w-xl md:col-span-12">
+            <Reveal className="mx-auto max-w-xl text-center md:col-span-12">
               <h2 className="font-display text-2xl font-semibold text-primary">{more("bakingTitle")}</h2>
               <p className="mt-3 leading-relaxed">{more("baking")}</p>
               <p className="mt-3 leading-relaxed">{more("baking2")}</p>
