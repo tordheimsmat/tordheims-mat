@@ -49,6 +49,7 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
     "/images/bakelse-kronartskocka.jpg",
     "/images/bakelse-munk.jpg",
     "/images/bakelse-fylld.jpg",
+    "/images/bakelse-tartbit.jpg",
   ];
 
   const serviceCards = [
@@ -162,28 +163,29 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
                 {more("eyebrow")}
               </p>
             </Reveal>
-            <article className="md:col-span-6">
-              <div className="grid grid-cols-2 gap-4">
-                {bakingImages.map((src, i) => (
-                  <div key={src} className="relative aspect-[4/5] overflow-hidden rounded-card">
-                    <Image
-                      src={src}
-                      alt={bakingAlts[i]}
-                      fill
-                      sizes="(min-width: 768px) 25vw, 50vw"
-                      className="object-cover"
-                    />
-                  </div>
-                ))}
-              </div>
-              <p className="mt-2 text-xs italic text-ink/60">{more("credit")}</p>
-              <Reveal>
-                <h2 className="mt-6 font-display text-2xl font-semibold text-primary">{more("bakingTitle")}</h2>
-                <p className="mt-3 leading-relaxed">{more("baking")}</p>
-                <p className="mt-3 leading-relaxed">{more("baking2")}</p>
-              </Reveal>
-            </article>
-            <article className="md:col-span-6">
+            {/* Hembakat: fem bilder i en rad, texten under */}
+            <div className="grid grid-cols-2 gap-4 md:col-span-12 md:grid-cols-5">
+              {bakingImages.map((src, i) => (
+                <div key={src} className="relative aspect-[4/5] overflow-hidden rounded-card">
+                  <Image
+                    src={src}
+                    alt={bakingAlts[i]}
+                    fill
+                    sizes="(min-width: 768px) 20vw, 50vw"
+                    className="object-cover"
+                  />
+                </div>
+              ))}
+            </div>
+            <p className="-mt-8 text-xs italic text-ink/60 md:col-span-12">{more("credit")}</p>
+            <Reveal className="max-w-xl md:col-span-12">
+              <h2 className="font-display text-2xl font-semibold text-primary">{more("bakingTitle")}</h2>
+              <p className="mt-3 leading-relaxed">{more("baking")}</p>
+              <p className="mt-3 leading-relaxed">{more("baking2")}</p>
+            </Reveal>
+
+            {/* Magasin: bild och text bredvid varandra */}
+            <figure className="md:col-span-6">
               <div className="relative aspect-[4/5] overflow-hidden rounded-card">
                 <Image
                   src="/images/pannacotta-fonster.jpg"
@@ -193,13 +195,13 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
                   className="object-cover"
                 />
               </div>
-              <p className="mt-2 text-xs italic text-ink/60">{more("credit")}</p>
-              <Reveal delay={0.12}>
-                <h2 className="mt-6 font-display text-2xl font-semibold text-primary">{more("pressTitle")}</h2>
-                <p className="mt-3 leading-relaxed">{more("press")}</p>
-                <p className="mt-3 leading-relaxed">{more("press2")}</p>
-              </Reveal>
-            </article>
+              <figcaption className="mt-2 text-xs italic text-ink/60">{more("credit")}</figcaption>
+            </figure>
+            <Reveal className="self-center md:col-span-6">
+              <h2 className="font-display text-2xl font-semibold text-primary">{more("pressTitle")}</h2>
+              <p className="mt-3 leading-relaxed">{more("press")}</p>
+              <p className="mt-3 leading-relaxed">{more("press2")}</p>
+            </Reveal>
           </div>
         </section>
 
