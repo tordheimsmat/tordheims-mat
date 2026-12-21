@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+/*
+  Designsystemet: alla färger, typsnitt, rundningar och skuggor definieras HÄR.
+  Vill du byta färg på hela sidan ändrar du bara värdena nedan.
+  
+*/
+@theme {
+  /* Palett "Kol & rost" (vald 2026-12-18). Namnen beskriver rollen, inte färgen, så att paletten kan bytas här utan att röra resten av koden. */
+  --color-primary: #161616; /* Huvudfärg: rubriker, knappar, mörka sektioner */
+  --color-primary-dark: #0b0b0b;
+  --color-surface: #f3f0ea; /* Bakgrund */
+  --color-surface-dark: #e7e2d8;
+  --color-accent: #c0633a; /* Accent: knappar och detaljer på mörk botten, citattecken */
+  --color-accent-dark: #8f3f20; /* Accent som text på ljus botten (läsbarhet) */
+  --color-accent-light: #e3906a; /* Accent som liten text på mörk botten (läsbarhet) */
+  --color-ink: #161616; /* Brödtext */
+
+  /* Typsnitt (valda 2026-12-20): Gloock för rubriker, Hanken Grotesk för brödtext och knappar. */
+  --font-display: var(--font-heading), Georgia, serif;
+  --font-sans: var(--font-body), system-ui, sans-serif;
+
+  --radius-card: 2px; /* Nästan raka hörn: stramt och redaktionellt */
+  --shadow-card: none;
+}
+
+/* Gloock finns bara i en vikt och utan kursiv. Stäng av webbläsarens "låtsas-fetstil/kursiv" så att rubrikerna ser ut som typsnittet är ritat. */
+.font-display {
+  font-synthesis: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}

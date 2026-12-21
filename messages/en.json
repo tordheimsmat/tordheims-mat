@@ -1,0 +1,179 @@
+{
+  "Meta": {
+    "title": "Private chef in Stockholm | Tordheims Mat",
+    "description": "Private chef in Stockholm who cooks dinner in your home or at your office. Scandinavian food with an unexpected twist. Book two weeks ahead."
+  },
+  "Nav": {
+    "services": "Services",
+    "about": "About",
+    "menu": "Menu",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "language": "Svenska",
+    "faq": "FAQ",
+    "process": "How it works"
+  },
+  "Hero": {
+    "eyebrow": "Private chef · Events · Companies",
+    "title": "Private chef in Stockholm",
+    "lead": "My name is Jannis Tordheim and I am a private chef in Stockholm. I cook dinner in your home or at your office, for companies and groups who want to eat really well without leaving the table.",
+    "tagline": "Scandinavian produce. Clean flavours with an unexpected twist.",
+    "cta": "Send an enquiry",
+    "secondary": "See the services"
+  },
+  "Services": {
+    "eyebrow": "Services",
+    "home": {
+      "title": "Dinner in your home",
+      "text": "You invite. I cook. I prepare most of it in advance, then finish it in your kitchen. You get a chef at home for an evening and can be with your guests instead of at the stove.",
+      "text2": "A good fit when you want to treat clients, colleagues or friends to something out of the ordinary."
+    },
+    "office": {
+      "title": "Events at the office",
+      "text": "Does your office have a kitchen with a stove, oven, fridge and freezer? Then I can cook dinner there. A client dinner, a team dinner or an evening with the board, in your own space.",
+      "text2": "No restaurant to book. The food comes to you."
+    },
+    "other": {
+      "title": "Something else in mind?",
+      "text": "Maybe a cooking class for the team, or something completely different. Get in touch.",
+      "text2": "I am always open to discussing the set-up."
+    }
+  },
+  "About": {
+    "title": "About me",
+    "text": "I have worked as a chef for ten years: as head chef, pastry chef and private chef. Today I work alone. No team, no middlemen. I am the one who plans, cooks and stands in your kitchen.",
+    "foodTitle": "My food: Scandinavian with an unexpected twist",
+    "food1": "My father is from Greece. At home, food has always been at the centre. It is around the dinner table that relationships and memories are made.",
+    "quote": "Flavourful memories are lasting memories.",
+    "food2": "I cook Scandinavian food with influences from around the world, mainly the Mediterranean. Clean flavours with an unexpected twist. Tangy rather than rustic. Sweet, salty, tangy and hearty, ideally on the same plate.",
+    "imageAlt": "Jannis Tordheim in chef's whites with arms crossed",
+    "photoCredit": "Photo: Amanda Lindgren"
+  },
+  "Gallery": {
+    "title": "From the kitchen",
+    "credit": "Photo: Jannis Tordheim"
+  },
+  "Contact": {
+    "title": "Send an enquiry",
+    "lead": "Tell me the date, the number of guests and where the dinner will be. Mention allergies and dietary needs straight away. I will get back to you with a proposal.",
+    "soon": "The contact form is coming in the next version of the site.",
+    "email": "Email",
+    "phone": "Phone",
+    "credits": "Photos: Jannis Tordheim (food) · Amanda Lindgren (portraits)"
+  },
+  "Footer": {
+    "rights": "All rights reserved."
+  },
+  "Statement": {
+    "text": "Sweet. Savory. Tangy. Hearty."
+  },
+  "Menu": {
+    "eyebrow": "Sample menu",
+    "title": "An evening could look like this",
+    "lead": "Six courses with a wine for each. The wines were chosen by sommelier Simon Källquist. I put every menu together for you and the occasion.",
+    "imageAlt": "Cumin and apple parfait on a wooden table",
+    "courses": [
+      {
+        "name": "Amuse bouche",
+        "desc": "Prawn quenelle with 'nduja butter, cucumber vinaigrette and cress",
+        "wine": ""
+      },
+      {
+        "name": "Steak tartare",
+        "desc": "Baked onion vinaigrette, pickled coriander seeds, tarragon cream and sourdough crumb",
+        "wine": "Bishop's Peak Pinot Noir 2023 · California"
+      },
+      {
+        "name": "Gnudi",
+        "desc": "Parmigiano Reggiano, ricotta, capers, cured lemon, wild oregano, pine nuts and charcoal-grilled tomato broth",
+        "wine": "Bender Riesling 2025 · Pfalz"
+      },
+      {
+        "name": "Chicken ballotine",
+        "desc": "Swedish farm chicken, morel and vin jaune foam, sage-buttered sweet potato pavé",
+        "wine": "Poggio San Polo Chianti 2025 · Tuscany"
+      },
+      {
+        "name": "Gorgonzola pannacotta",
+        "desc": "Tarragon-candied pistachios, pears and red onion marmalade",
+        "wine": "Château Menota 2022 · Bordeaux"
+      },
+      {
+        "name": "Cumin-apple parfait",
+        "desc": "French almond cake with rosemary sugar, Granny Smith snow, fried yeast and yoghurt crisps",
+        "wine": "Castiôn Moscato d'Asti 2025 · Piedmont"
+      }
+    ]
+  },
+  "Images": {
+    "heroPortrait": "Jannis Tordheim holding a grilled pointed cabbage",
+    "heroDish": "Steak tartare with tarragon mayonnaise on a black plate",
+    "aboutPlayful": "Jannis Tordheim behind a charred pointed cabbage",
+    "home": "Chicken ballotine and a glass of white wine on a laid table",
+    "office": "Coffee, cake and pastries on a concrete table",
+    "other": "Filo pie topped with dill and cress"
+  },
+  "Process": {
+    "title": "How it works",
+    "steps": [
+      {
+        "title": "You send an enquiry.",
+        "text": "Date, number of guests, location and any allergies or dietary needs."
+      },
+      {
+        "title": "I suggest a menu.",
+        "text": "I always list the allergens for every dish."
+      },
+      {
+        "title": "I prepare.",
+        "text": "As much as possible is ready before I arrive."
+      },
+      {
+        "title": "The dinner.",
+        "text": "On site I reheat, finish and cook what needs cooking there. I serve up to 15 guests myself. Afterwards I clean up after myself in the kitchen."
+      }
+    ],
+    "booking": "Book at least two weeks ahead. I need any changes no later than four days before the dinner."
+  },
+  "Practical": {
+    "kitchenTitle": "What the kitchen needs",
+    "mustLabel": "Must have:",
+    "must": "stove, oven, fridge and freezer.",
+    "niceLabel": "Good to have:",
+    "nice": "plates, cutlery, glasses and a dishwasher.",
+    "kitchenNote": "Not sure about your kitchen? Write what you have in your enquiry and I will get back to you.",
+    "priceTitle": "What does a private chef in Stockholm cost?",
+    "price": "The price depends on the number of guests, the menu and the location, so I set it based on your enquiry. You buy the drinks yourselves. If you want wine suggestions I am happy to help, at a cost, since it is working time.",
+    "areaTitle": "Private chef in Stockholm and all of Sweden",
+    "area": "I am based in Stockholm and take jobs across the Stockholm area. Further away works too, I have a car. For longer distances you cover travel and any overnight stay."
+  },
+  "Faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "q": "How many guests can you cook for?",
+        "a": "It depends on the kitchen, the menu and the set-up, so tell me how many you are when you get in touch. I serve up to 15 guests myself. If you are more, you arrange serving staff so I can focus on the food."
+      },
+      {
+        "q": "Do you cook in our kitchen?",
+        "a": "Yes, but I prepare as much as possible in advance. On site I reheat, finish and cook what needs cooking there. The kitchen needs a stove, oven, fridge and freezer. Plates, cutlery, glasses and a dishwasher are a plus. I wash my own equipment and clean up after myself."
+      },
+      {
+        "q": "Do you take jobs outside Stockholm?",
+        "a": "Yes. I am based in Stockholm and take jobs across the Stockholm area, but I am happy to travel further. I have a car. For longer distances you cover travel and any overnight stay. Write the location and date in your enquiry and I will get back to you with a plan."
+      },
+      {
+        "q": "What does it cost to book you?",
+        "a": "The price is set based on your enquiry, since it depends on the number of guests, the menu and the location. You buy the drinks yourselves. I can suggest wines at a cost, since that counts as working time. Travel and overnight stays outside Stockholm are extra."
+      },
+      {
+        "q": "Can you adapt the menu to allergies and dietary needs?",
+        "a": "Yes, of course. Any kind of special diet can be handled, but I need to know what it is when you book. In the menu proposal I always list the allergens for every dish, so everyone knows what they are eating. Write allergies and wishes directly in your enquiry."
+      },
+      {
+        "q": "How far in advance do we need to book?",
+        "a": "Book at least two weeks ahead. That gives me time to create a menu, buy produce and prepare most of it. I need changes, for example to the number of guests or dietary needs, no later than four days before the dinner. Send an enquiry with a date and I will see if it works."
+      }
+    ]
+  }
+}
