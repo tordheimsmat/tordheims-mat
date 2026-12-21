@@ -97,8 +97,8 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
             <figure className="md:col-span-6">
               <div className="relative aspect-[4/5] overflow-hidden rounded-card">
                 <Image
-                  src="/images/jannis-portratt.jpg"
-                  alt={img("heroPortrait")}
+                  src="/images/jannis.jpg"
+                  alt={about("imageAlt")}
                   fill
                   priority
                   sizes="(min-width: 768px) 50vw, 100vw"
@@ -161,8 +161,8 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
             <figure className="md:col-span-6">
               <div className="relative aspect-[4/5] overflow-hidden rounded-card">
                 <Image
-                  src="/images/jannis.jpg"
-                  alt={about("imageAlt")}
+                  src="/images/jannis-portratt.jpg"
+                  alt={img("heroPortrait")}
                   fill
                   sizes="(min-width: 768px) 50vw, 100vw"
                   className="object-cover"
