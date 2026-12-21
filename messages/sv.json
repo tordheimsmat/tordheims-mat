@@ -175,5 +175,22 @@
         "a": "Boka minst två veckor innan. Då hinner jag ta fram en meny, köpa råvaror och förbereda det mesta. Ändringar, till exempel i antal gäster eller specialkost, behöver jag senast fyra dagar före middagen. Skicka en förfrågan med datum, så ser jag om det passar."
       }
     ]
+  },
+  "More": {
+    "eyebrow": "Mer än middagar",
+    "bakingTitle": "Hembakat",
+    "baking": "Jag bakar små bakelser till fikat, mötet eller kalaset. Inga tårtor, bara sådant som ryms i en hand.",
+    "baking2": "Berätta datum och hur många ni är, så föreslår jag ett urval.",
+    "pressTitle": "Recept och matinnehåll till magasin",
+    "press": "Jag tar fram recept, lagar maten och fotograferar den själv. För tidningar, magasin och andra som behöver matinnehåll.",
+    "press2": "Är du redaktör? Berätta vad du behöver, så återkommer jag.",
+    "pressImageAlt": "Gorgonzolapannacotta i fönsterljus",
+    "bakingImageAlt": [
+      "Fylld bulle med gul kräm",
+      "Bakelse formad som en kotte",
+      "Liten munk på mörk tallrik",
+      "Smördegsbakelse med krämfyllning"
+    ],
+    "credit": "Foto: Jannis Tordheim"
   }
 }

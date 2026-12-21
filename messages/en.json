@@ -175,5 +175,22 @@
         "a": "Book at least two weeks ahead. That gives me time to create a menu, buy produce and prepare most of it. I need changes, for example to the number of guests or dietary needs, no later than four days before the dinner. Send an enquiry with a date and I will see if it works."
       }
     ]
+  },
+  "More": {
+    "eyebrow": "More than dinners",
+    "bakingTitle": "Home baking",
+    "baking": "I bake small pastries for the coffee break, the meeting or the party. No cakes, only things that fit in one hand.",
+    "baking2": "Tell me the date and how many you are, and I will suggest a selection.",
+    "pressTitle": "Recipes and food content for magazines",
+    "press": "I develop recipes, cook the food and photograph it myself. For newspapers, magazines and anyone else who needs food content.",
+    "press2": "Are you an editor? Tell me what you need and I will get back to you.",
+    "pressImageAlt": "Gorgonzola pannacotta in window light",
+    "bakingImageAlt": [
+      "Filled bun with yellow cream",
+      "Pastry shaped like a pine cone",
+      "Small doughnut on a dark plate",
+      "Puff pastry with cream filling"
+    ],
+    "credit": "Photo: Jannis Tordheim"
   }
 }
