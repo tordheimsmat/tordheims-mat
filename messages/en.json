@@ -16,8 +16,7 @@
   "Hero": {
     "eyebrow": "Private chef · Events · Companies",
     "title": "Private chef in Stockholm",
-    "lead": "My name is Jannis Tordheim and I am a private chef in Stockholm. I cook dinner in your home or at your office, for companies and groups who want to eat really well without leaving the table.",
-    "tagline": "Scandinavian produce. Clean flavours with an unexpected twist.",
+    "lead": "I cook so that people remember the evening. Not just what they ate, but how it felt around the table. I come to your home or your office, take over the kitchen and cook food that makes me happy. What is best right now decides the menu, ideally from growers nearby. And there is always something unexpected on the plate.",
     "cta": "Send an enquiry",
     "secondary": "See the services"
   },
@@ -47,7 +46,12 @@
     "quote": "Flavourful memories are lasting memories.",
     "food2": "I cook Scandinavian food with influences from around the world, mainly the Mediterranean. Clean flavours with an unexpected twist. Tangy rather than rustic. Sweet, salty, tangy and hearty, ideally on the same plate.",
     "imageAlt": "Jannis Tordheim in chef's whites with arms crossed",
-    "photoCredit": "Photo: Amanda Lindgren"
+    "photoCredit": "Photo: Amanda Lindgren",
+    "triptychAlt": [
+      "Jannis Tordheim holding a charred pointed cabbage in front of his chest",
+      "Jannis Tordheim holding a charred pointed cabbage in front of his face",
+      "Jannis Tordheim holding a charred pointed cabbage against his cheek"
+    ]
   },
   "Gallery": {
     "title": "From the kitchen",
@@ -175,5 +179,23 @@
         "a": "Book at least two weeks ahead. That gives me time to create a menu, buy produce and prepare most of it. I need changes, for example to the number of guests or dietary needs, no later than four days before the dinner. Send an enquiry with a date and I will see if it works."
       }
     ]
+  },
+  "More": {
+    "eyebrow": "More than dinners",
+    "bakingTitle": "Home baking",
+    "baking": "I bake small pastries for the coffee break, the meeting or the party. No cakes, only things that fit in one hand.",
+    "baking2": "Tell me the date and how many you are, and I will suggest a selection.",
+    "pressTitle": "Recipes and food content for magazines",
+    "press": "I develop recipes, cook the food and photograph it myself. For newspapers, magazines and anyone else who needs food content.",
+    "press2": "Are you an editor? Tell me what you need and I will get back to you.",
+    "pressImageAlt": "Gorgonzola pannacotta in window light",
+    "bakingImageAlt": [
+      "Filled bun with yellow cream",
+      "Pastry shaped like a pine cone",
+      "Small doughnut on a dark plate",
+      "Puff pastry with cream filling",
+      "Slice with raspberries on a dark plate"
+    ],
+    "credit": "Photo: Jannis Tordheim"
   }
 }

@@ -16,8 +16,7 @@
   "Hero": {
     "eyebrow": "Privatkock · Event · Företag",
     "title": "Privat kock i Stockholm",
-    "lead": "Jag heter Jannis Tordheim och är privat kock i Stockholm. Jag lagar middagen hemma hos er eller på kontoret, för företag och sällskap som vill äta riktigt bra utan att lämna bordet.",
-    "tagline": "Skandinaviska råvaror. Rena smaker med en oväntad touch.",
+    "lead": "Jag lagar mat för att folk ska minnas kvällen. Inte bara vad de åt, utan hur det kändes runt bordet. Jag kommer hem till er eller till kontoret, tar över köket och lagar mat som jag själv blir glad av. Det som är bäst just nu får styra menyn, gärna från odlare i närheten. Och det finns alltid något oväntat på tallriken.",
     "cta": "Skicka en förfrågan",
     "secondary": "Se tjänsterna"
   },
@@ -47,7 +46,12 @@
     "quote": "Smakfulla minnen är hållbara minnen.",
     "food2": "Jag lagar skandinavisk mat med influenser från omvärlden, främst Medelhavet. Rena smaker med en oväntad touch. Hellre syrligt än rustikt. Sött, salt, syrligt och mustigt, gärna på samma tallrik.",
     "imageAlt": "Jannis Tordheim i kockrock med armarna i kors",
-    "photoCredit": "Foto: Amanda Lindgren"
+    "photoCredit": "Foto: Amanda Lindgren",
+    "triptychAlt": [
+      "Jannis Tordheim håller en bränd spetskål framför bröstet",
+      "Jannis Tordheim håller en bränd spetskål framför ansiktet",
+      "Jannis Tordheim håller en bränd spetskål mot kinden"
+    ]
   },
   "Gallery": {
     "title": "Från köket",
@@ -175,5 +179,23 @@
         "a": "Boka minst två veckor innan. Då hinner jag ta fram en meny, köpa råvaror och förbereda det mesta. Ändringar, till exempel i antal gäster eller specialkost, behöver jag senast fyra dagar före middagen. Skicka en förfrågan med datum, så ser jag om det passar."
       }
     ]
+  },
+  "More": {
+    "eyebrow": "Mer än middagar",
+    "bakingTitle": "Hembakat",
+    "baking": "Jag bakar små bakelser till fikat, mötet eller kalaset. Inga tårtor, bara sådant som ryms i en hand.",
+    "baking2": "Berätta datum och hur många ni är, så föreslår jag ett urval.",
+    "pressTitle": "Recept och matinnehåll till magasin",
+    "press": "Jag tar fram recept, lagar maten och fotograferar den själv. För tidningar, magasin och andra som behöver matinnehåll.",
+    "press2": "Är du redaktör? Berätta vad du behöver, så återkommer jag.",
+    "pressImageAlt": "Gorgonzolapannacotta i fönsterljus",
+    "bakingImageAlt": [
+      "Fylld bulle med gul kräm",
+      "Bakelse formad som en kotte",
+      "Liten munk på mörk tallrik",
+      "Smördegsbakelse med krämfyllning",
+      "Tårtbit med hallon på mörk tallrik"
+    ],
+    "credit": "Foto: Jannis Tordheim"
   }
 }
