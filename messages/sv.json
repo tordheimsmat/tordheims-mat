@@ -78,7 +78,7 @@
     "imageAlt": "Äppel- och kumminparfait på ett träbord",
     "courses": [
       {
-        "name": "Amuse bouche",
+        "name": "Räkmousseline",
         "desc": "Räkquenelle med 'ndujasmör, gurkvinägrett och krasse",
         "wine": ""
       },
@@ -93,7 +93,7 @@
         "wine": "Bender Riesling 2025 · Pfalz"
       },
       {
-        "name": "Chicken ballotine",
+        "name": "Kycklingballotine",
         "desc": "Svensk gårdskyckling, skum på murklor och vin jaune, salviasmörad sötpotatispavé",
         "wine": "Poggio San Polo Chianti 2025 · Toscana"
       },
@@ -103,7 +103,7 @@
         "wine": "Château Menota 2022 · Bordeaux"
       },
       {
-        "name": "Cumin-apple parfait",
+        "name": "Kummin- och äppelparfait",
         "desc": "Fransk mandelkaka med rosmarinsocker, granny smith-snö, stekt jäst och yoghurtchips",
         "wine": "Castiôn Moscato d'Asti 2025 · Piemonte"
       }
