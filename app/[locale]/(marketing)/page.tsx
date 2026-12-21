@@ -44,6 +44,12 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
   const steps = process.raw("steps") as Step[];
   const faqs = faq.raw("items") as Faq[];
   const bakingAlts = more.raw("bakingImageAlt") as string[];
+  const triptychAlts = about.raw("triptychAlt") as string[];
+  const triptych = [
+    "/images/jannis-portratt.jpg",
+    "/images/jannis-spetskal.jpg",
+    "/images/jannis-spetskal-kind.jpg",
+  ];
   const bakingImages = [
     "/images/bakelse-bulle.jpg",
     "/images/bakelse-kronartskocka.jpg",
@@ -155,27 +161,27 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
           </div>
         </section>
 
-        {/* Om mig */}
+        {/* Om mig: rubrik, triptyk med tre porträtt, och texten under i två kolumner */}
         <section id="om-mig" className="scroll-mt-20 bg-surface-dark/60 py-24">
           <div className={`${container} ${grid}`}>
-            <figure className="md:col-span-6">
-              <div className="relative aspect-[4/5] overflow-hidden rounded-card">
-                <Image
-                  src="/images/jannis-portratt.jpg"
-                  alt={img("heroPortrait")}
-                  fill
-                  sizes="(min-width: 768px) 50vw, 100vw"
-                  className="object-cover"
-                />
+            <h2 className="font-display text-4xl font-semibold text-primary md:col-span-12 md:text-5xl">
+              {about("title")}
+            </h2>
+            <figure className="md:col-span-12">
+              <div className="grid grid-cols-3 gap-2 md:gap-4">
+                {triptych.map((src, i) => (
+                  <div key={src} className="relative aspect-[2/3] overflow-hidden rounded-card">
+                    <Image src={src} alt={triptychAlts[i]} fill sizes="33vw" className="object-cover" />
+                  </div>
+                ))}
               </div>
               <figcaption className="mt-2 text-xs italic text-ink/60">{about("photoCredit")}</figcaption>
             </figure>
+            <Reveal className="md:col-span-6">
+              <p className="text-lg leading-relaxed">{about("text")}</p>
+            </Reveal>
             <Reveal delay={0.1} className="md:col-span-6">
-              <h2 className="font-display text-4xl font-semibold text-primary md:text-5xl">
-                {about("title")}
-              </h2>
-              <p className="mt-6 text-lg leading-relaxed">{about("text")}</p>
-              <h2 className="mt-14 font-display text-3xl font-semibold text-primary md:text-4xl">
+              <h2 className="font-display text-3xl font-semibold text-primary md:text-4xl">
                 {about("foodTitle")}
               </h2>
               <p className="mt-6 text-lg leading-relaxed">{about("food1")}</p>

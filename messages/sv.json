@@ -47,7 +47,12 @@
     "quote": "Smakfulla minnen är hållbara minnen.",
     "food2": "Jag lagar skandinavisk mat med influenser från omvärlden, främst Medelhavet. Rena smaker med en oväntad touch. Hellre syrligt än rustikt. Sött, salt, syrligt och mustigt, gärna på samma tallrik.",
     "imageAlt": "Jannis Tordheim i kockrock med armarna i kors",
-    "photoCredit": "Foto: Amanda Lindgren"
+    "photoCredit": "Foto: Amanda Lindgren",
+    "triptychAlt": [
+      "Jannis Tordheim håller en bränd spetskål framför bröstet",
+      "Jannis Tordheim håller en bränd spetskål framför ansiktet",
+      "Jannis Tordheim håller en bränd spetskål mot kinden"
+    ]
   },
   "Gallery": {
     "title": "Från köket",

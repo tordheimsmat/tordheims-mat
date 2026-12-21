@@ -47,7 +47,12 @@
     "quote": "Flavourful memories are lasting memories.",
     "food2": "I cook Scandinavian food with influences from around the world, mainly the Mediterranean. Clean flavours with an unexpected twist. Tangy rather than rustic. Sweet, salty, tangy and hearty, ideally on the same plate.",
     "imageAlt": "Jannis Tordheim in chef's whites with arms crossed",
-    "photoCredit": "Photo: Amanda Lindgren"
+    "photoCredit": "Photo: Amanda Lindgren",
+    "triptychAlt": [
+      "Jannis Tordheim holding a charred pointed cabbage in front of his chest",
+      "Jannis Tordheim holding a charred pointed cabbage in front of his face",
+      "Jannis Tordheim holding a charred pointed cabbage against his cheek"
+    ]
   },
   "Gallery": {
     "title": "From the kitchen",
