@@ -23,3 +23,8 @@ Texten från dokumentet "Startsidan: färdig text (svenska)" ligger nu på start
 nya avsnitt (Så går det till, kök, pris, område, Vanliga frågor) och ny sidtitel och metabeskrivning.
 Avvikelser: inget "vi" (jag-form), Medelhavet nämns bara i brödtexten och inte i rubriker eller metabeskrivning
 (Jannis lagar inte grekisk mat), och länkar till sidor som inte finns än är utelämnade.
+
+## 2026-12-20
+- **Animationer:** Motion (motion.dev) för diskreta in-toningar på startsidan. Bara text animeras: rubriker och textblock tonar in och glider upp ca 28 px en gång när de syns, tjänstekortens texter en i taget. Bilder visas alltid direkt (Jannis 2026-12-20: in-toning av bilder såg ut som långsam laddning). Ingen skalning, inga överlapp, inget som ändrar rutnätet. Besökare med "Minska rörelse" påslaget får bara en ton-in utan förflyttning.
+- **Svep-galleri provat och borttaget (2026-12-20):** Jannis föredrog vanligt rutnät med bilder som syns direkt och bara text som animeras.
+- **Nya typsnitt (2026-12-20):** Playfair Display + Inter byttes ut eftersom de känns typiska för AI-byggda sajter. Fem kombinationer visades, Jannis valde Gloock (rubriker) + Hanken Grotesk (brödtext och knappar). Gloock har bara en vikt och ingen kursiv, så webbläsarens låtsas-fetstil är avstängd på rubrikerna.

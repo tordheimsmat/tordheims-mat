@@ -1,20 +1,23 @@
 import type { Metadata } from "next";
-import { Inter, Playfair_Display } from "next/font/google";
+import { Gloock, Hanken_Grotesk } from "next/font/google";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { MotionProvider } from "@/components/Reveal";
 import { routing } from "@/i18n/routing";
 import "../globals.css";
 
-const playfair = Playfair_Display({
-  variable: "--font-playfair",
+// Typsnitten laddas här och får CSS-variabler. Själva valet görs i globals.css.
+const heading = Gloock({
+  variable: "--font-heading",
   subsets: ["latin"],
-  style: ["normal", "italic"],
+  weight: "400",
 });
 
-const inter = Inter({
-  variable: "--font-inter",
+const body = Hanken_Grotesk({
+  variable: "--font-body",
   subsets: ["latin"],
+  style: ["normal", "italic"],
 });
 
 // Bygg en statisk version av sidan för varje språk.
@@ -41,10 +44,12 @@ export default async function LocaleLayout({
   return (
     <html
       lang={locale}
-      className={`${playfair.variable} ${inter.variable} h-full antialiased`}
+      className={`${heading.variable} ${body.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col">
-        <NextIntlClientProvider>{children}</NextIntlClientProvider>
+        <NextIntlClientProvider>
+          <MotionProvider>{children}</MotionProvider>
+        </NextIntlClientProvider>
       </body>
     </html>
   );
