@@ -155,56 +155,6 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
           </div>
         </section>
 
-        {/* Mer än middagar: hembakat och magasinsarbete, två lika breda kolumner */}
-        <section className="border-t border-primary/15 py-24">
-          <div className={`${container} ${grid}`}>
-            <Reveal className="md:col-span-12">
-              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent-dark">
-                {more("eyebrow")}
-              </p>
-            </Reveal>
-            {/* Hembakat: fem bilder i en rad, texten under */}
-            <div className="grid grid-cols-2 gap-4 md:col-span-12 md:grid-cols-5">
-              {bakingImages.map((src, i) => (
-                <div key={src} className="relative aspect-[4/5] overflow-hidden rounded-card">
-                  <Image
-                    src={src}
-                    alt={bakingAlts[i]}
-                    fill
-                    sizes="(min-width: 768px) 20vw, 50vw"
-                    className="object-cover"
-                  />
-                </div>
-              ))}
-            </div>
-            <p className="-mt-8 text-xs italic text-ink/60 md:col-span-12">{more("credit")}</p>
-            <Reveal className="max-w-xl md:col-span-12">
-              <h2 className="font-display text-2xl font-semibold text-primary">{more("bakingTitle")}</h2>
-              <p className="mt-3 leading-relaxed">{more("baking")}</p>
-              <p className="mt-3 leading-relaxed">{more("baking2")}</p>
-            </Reveal>
-
-            {/* Magasin: bild och text bredvid varandra */}
-            <figure className="md:col-span-6">
-              <div className="relative aspect-[4/5] overflow-hidden rounded-card">
-                <Image
-                  src="/images/pannacotta-fonster.jpg"
-                  alt={more("pressImageAlt")}
-                  fill
-                  sizes="(min-width: 768px) 50vw, 100vw"
-                  className="object-cover"
-                />
-              </div>
-              <figcaption className="mt-2 text-xs italic text-ink/60">{more("credit")}</figcaption>
-            </figure>
-            <Reveal className="self-center md:col-span-6">
-              <h2 className="font-display text-2xl font-semibold text-primary">{more("pressTitle")}</h2>
-              <p className="mt-3 leading-relaxed">{more("press")}</p>
-              <p className="mt-3 leading-relaxed">{more("press2")}</p>
-            </Reveal>
-          </div>
-        </section>
-
         {/* Om mig */}
         <section id="om-mig" className="scroll-mt-20 bg-surface-dark/60 py-24">
           <div className={`${container} ${grid}`}>
@@ -396,6 +346,55 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
               <p className="text-sm font-normal text-ink/60">{contact("soon")}</p>
               <p className="text-xs font-normal italic text-ink/60">{contact("credits")}</p>
             </div>
+          </div>
+        </section>
+        {/* Mer än middagar: hembakat och magasinsarbete, två lika breda kolumner */}
+        <section className="border-t border-primary/15 py-24">
+          <div className={`${container} ${grid}`}>
+            <Reveal className="md:col-span-12">
+              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent-dark">
+                {more("eyebrow")}
+              </p>
+            </Reveal>
+            {/* Hembakat: fem bilder i en rad, texten under */}
+            <div className="grid grid-cols-2 gap-4 md:col-span-12 md:grid-cols-5">
+              {bakingImages.map((src, i) => (
+                <div key={src} className="relative aspect-[4/5] overflow-hidden rounded-card">
+                  <Image
+                    src={src}
+                    alt={bakingAlts[i]}
+                    fill
+                    sizes="(min-width: 768px) 20vw, 50vw"
+                    className="object-cover"
+                  />
+                </div>
+              ))}
+            </div>
+            <p className="-mt-8 text-xs italic text-ink/60 md:col-span-12">{more("credit")}</p>
+            <Reveal className="max-w-xl md:col-span-12">
+              <h2 className="font-display text-2xl font-semibold text-primary">{more("bakingTitle")}</h2>
+              <p className="mt-3 leading-relaxed">{more("baking")}</p>
+              <p className="mt-3 leading-relaxed">{more("baking2")}</p>
+            </Reveal>
+
+            {/* Magasin: bild och text bredvid varandra */}
+            <figure className="md:col-span-6">
+              <div className="relative aspect-[4/5] overflow-hidden rounded-card">
+                <Image
+                  src="/images/pannacotta-fonster.jpg"
+                  alt={more("pressImageAlt")}
+                  fill
+                  sizes="(min-width: 768px) 50vw, 100vw"
+                  className="object-cover"
+                />
+              </div>
+              <figcaption className="mt-2 text-xs italic text-ink/60">{more("credit")}</figcaption>
+            </figure>
+            <Reveal className="self-center md:col-span-6">
+              <h2 className="font-display text-2xl font-semibold text-primary">{more("pressTitle")}</h2>
+              <p className="mt-3 leading-relaxed">{more("press")}</p>
+              <p className="mt-3 leading-relaxed">{more("press2")}</p>
+            </Reveal>
           </div>
         </section>
       </main>
