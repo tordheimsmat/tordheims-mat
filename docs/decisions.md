@@ -28,3 +28,8 @@ Avvikelser: inget "vi" (jag-form), Medelhavet nämns bara i brödtexten och inte
 - **Animationer:** Motion (motion.dev) för diskreta in-toningar på startsidan. Bara text animeras: rubriker och textblock tonar in och glider upp ca 28 px en gång när de syns, tjänstekortens texter en i taget. Bilder visas alltid direkt (Jannis 2026-12-20: in-toning av bilder såg ut som långsam laddning). Ingen skalning, inga överlapp, inget som ändrar rutnätet. Besökare med "Minska rörelse" påslaget får bara en ton-in utan förflyttning.
 - **Svep-galleri provat och borttaget (2026-12-20):** Jannis föredrog vanligt rutnät med bilder som syns direkt och bara text som animeras.
 - **Nya typsnitt (2026-12-20):** Playfair Display + Inter byttes ut eftersom de känns typiska för AI-byggda sajter. Fem kombinationer visades, Jannis valde Gloock (rubriker) + Hanken Grotesk (brödtext och knappar). Gloock har bara en vikt och ingen kursiv, så webbläsarens låtsas-fetstil är avstängd på rubrikerna.
+
+## 2026-12-21 – Teknisk SEO utan kostnad
+- Sajten ligger kvar på tordheims-mat.vercel.app (ingen egen domän nu). Adressen finns bara i `lib/site.ts` (`site.url`) så den är lätt att byta senare.
+- Lagt till sajtkarta (`app/sitemap.ts`), robots.txt (`app/robots.ts`), canonical + hreflang (sv/en) och delningsbild (Open Graph) i layouten.
+- Strukturerad data (JSON-LD) på startsidan: företaget (kock i Stockholm, hela Sverige) och FAQ. Org.nr visas aldrig.

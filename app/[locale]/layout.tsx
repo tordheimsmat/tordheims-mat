@@ -5,6 +5,7 @@ import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { MotionProvider } from "@/components/Reveal";
 import { routing } from "@/i18n/routing";
+import { site } from "@/lib/site";
 import "../globals.css";
 
 // Typsnitten laddas här och får CSS-variabler. Själva valet görs i globals.css.
@@ -30,7 +31,29 @@ export async function generateMetadata({
 }: LayoutProps<"/[locale]">): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "Meta" });
-  return { title: t("title"), description: t("description") };
+  const path = locale === routing.defaultLocale ? "/" : `/${locale}`;
+  return {
+    // metadataBase gör att alla relativa länkar blir fullständiga adresser.
+    metadataBase: new URL(site.url),
+    title: t("title"),
+    description: t("description"),
+    // Berättar för Google vilken adress som är "originalet" och att
+    // det finns en svensk och en engelsk version av samma sida.
+    alternates: {
+      canonical: path,
+      languages: { sv: "/", en: "/en", "x-default": "/" },
+    },
+    // Hur sidan ser ut när någon delar länken (LinkedIn, Messenger m.fl.).
+    openGraph: {
+      type: "website",
+      url: path,
+      siteName: site.name,
+      title: t("title"),
+      description: t("description"),
+      locale: locale === "sv" ? "sv_SE" : "en_GB",
+      images: [{ url: "/images/ballotine.jpg", alt: site.name }],
+    },
+  };
 }
 
 export default async function LocaleLayout({

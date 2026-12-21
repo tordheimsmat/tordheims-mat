@@ -4,6 +4,7 @@ import { setRequestLocale } from "next-intl/server";
 import { use } from "react";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { JsonLd } from "@/components/JsonLd";
 import { Reveal } from "@/components/Reveal";
 import { site } from "@/lib/site";
 
@@ -39,6 +40,7 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
   const faq = useTranslations("Faq");
   const more = useTranslations("More");
   const img = useTranslations("Images");
+  const meta = useTranslations("Meta");
 
   const courses = menu.raw("courses") as Course[];
   const steps = process.raw("steps") as Step[];
@@ -72,6 +74,7 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
 
   return (
     <>
+      <JsonLd locale={locale} description={meta("description")} faqs={faqs} />
       <Header />
       <main id="top" className="flex-1">
         {/* Hero */}
