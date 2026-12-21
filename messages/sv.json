@@ -50,7 +50,46 @@
   },
   "Gallery": {
     "title": "Från köket",
-    "credit": "Foto: Jannis Tordheim"
+    "credit": "Foto: Jannis Tordheim",
+    "view": "Visa bild",
+    "close": "Stäng",
+    "prev": "Föregående bild",
+    "next": "Nästa bild",
+    "label": "Bild {current} av {total}",
+    "items": [
+      {
+        "title": "Kolsvart",
+        "alt": "Kolsvart rätt med bränd kål på en rostbrun tallrik"
+      },
+      {
+        "title": "Råbiff med dragonmajonnäs",
+        "alt": "Råbiff med dragonmajonnäs på vit tallrik"
+      },
+      {
+        "title": "Ricottagnudi",
+        "alt": "Ricottagnudi i koleldad tomatbuljong"
+      },
+      {
+        "title": "Äppel- och kumminparfait",
+        "alt": "Äppel- och kumminparfait med mandelkaka"
+      },
+      {
+        "title": "Gorgonzolapannacotta",
+        "alt": "Gorgonzolapannacotta med päron och ett glas sött vin"
+      },
+      {
+        "title": "Ricottagnudi och rött",
+        "alt": "Ricottagnudi med ett glas rött vin på ett träbord"
+      },
+      {
+        "title": "Kycklingballotine",
+        "alt": "Kycklingballotine på mörk tallrik"
+      },
+      {
+        "title": "Pannacotta på mörkt",
+        "alt": "Gorgonzolapannacotta på mörk tallrik"
+      }
+    ]
   },
   "Contact": {
     "title": "Hör av dig",

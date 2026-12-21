@@ -50,7 +50,46 @@
   },
   "Gallery": {
     "title": "From the kitchen",
-    "credit": "Photo: Jannis Tordheim"
+    "credit": "Photo: Jannis Tordheim",
+    "view": "View photo",
+    "close": "Close",
+    "prev": "Previous photo",
+    "next": "Next photo",
+    "label": "Photo {current} of {total}",
+    "items": [
+      {
+        "title": "Charcoal black",
+        "alt": "Charcoal-black dish with burnt cabbage on a rust-brown plate"
+      },
+      {
+        "title": "Steak tartare with tarragon mayonnaise",
+        "alt": "Steak tartare with tarragon mayonnaise on a white plate"
+      },
+      {
+        "title": "Ricotta gnudi",
+        "alt": "Ricotta gnudi in charred tomato broth"
+      },
+      {
+        "title": "Apple and caraway parfait",
+        "alt": "Apple and caraway parfait with almond cake"
+      },
+      {
+        "title": "Gorgonzola panna cotta",
+        "alt": "Gorgonzola panna cotta with pear and a glass of sweet wine"
+      },
+      {
+        "title": "Ricotta gnudi and red wine",
+        "alt": "Ricotta gnudi with a glass of red wine on a wooden table"
+      },
+      {
+        "title": "Chicken ballotine",
+        "alt": "Chicken ballotine on a dark plate"
+      },
+      {
+        "title": "Panna cotta on dark",
+        "alt": "Gorgonzola panna cotta on a dark plate"
+      }
+    ]
   },
   "Contact": {
     "title": "Get in touch",

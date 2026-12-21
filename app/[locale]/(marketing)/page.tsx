@@ -2,6 +2,7 @@ import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { use } from "react";
+import { Gallery } from "@/components/Gallery";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { Reveal } from "@/components/Reveal";
@@ -9,16 +10,16 @@ import { site } from "@/lib/site";
 
 type Course = { name: string; desc: string; wine: string };
 
-// Galleriet: åtta bilder i lika stora rutor.
-const gallery = [
-  { src: "/images/kolsvart.jpg", alt: "Kolsvart rätt med bränd kål på en rostbrun tallrik" },
-  { src: "/images/rabiff-vit.jpg", alt: "Råbiff med dragonmajonnäs på vit tallrik" },
-  { src: "/images/gnudi.jpg", alt: "Ricottagnudi i koleldad tomatbuljong" },
-  { src: "/images/parfait.jpg", alt: "Äppel- och kumminparfait med mandelkaka" },
-  { src: "/images/pannacotta-vin.jpg", alt: "Gorgonzolapannacotta med päron och ett glas sött vin" },
-  { src: "/images/gnudi-bord.jpg", alt: "Ricottagnudi med ett glas rött vin på ett träbord" },
-  { src: "/images/ballotine.jpg", alt: "Kycklingballotine på mörk tallrik" },
-  { src: "/images/pannacotta.jpg", alt: "Gorgonzolapannacotta på mörk tallrik" },
+// Galleriet: åtta bilder i lika stora rutor. Titlar och alt-texter finns i messages/*.json (Gallery.items).
+const gallerySrcs = [
+  "/images/kolsvart.jpg",
+  "/images/rabiff-vit.jpg",
+  "/images/gnudi.jpg",
+  "/images/parfait.jpg",
+  "/images/pannacotta-vin.jpg",
+  "/images/gnudi-bord.jpg",
+  "/images/ballotine.jpg",
+  "/images/pannacotta.jpg",
 ];
 
 export default function HomePage({ params }: PageProps<"/[locale]">) {
@@ -35,6 +36,8 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
   const img = useTranslations("Images");
 
   const courses = menu.raw("courses") as Course[];
+  const galleryItems = galleryT.raw("items") as { title: string; alt: string }[];
+  const photos = gallerySrcs.map((src, i) => ({ src, ...galleryItems[i] }));
 
   const serviceCards = [
     { key: "home", src: "/images/ballotine-vin.jpg" },
@@ -208,7 +211,7 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
           </div>
         </section>
 
-        {/* Galleri: lika stora rutor i samma grid */}
+        {/* Galleri: lika stora rutor i samma grid, klick öppnar bilden stort (components/Gallery.tsx) */}
         <section id="galleri" className="scroll-mt-20 py-24">
           <div className={`${container} ${grid}`}>
             <Reveal className="md:col-span-12">
@@ -216,19 +219,18 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
                 {galleryT("title")}
               </h2>
             </Reveal>
-            <div className="grid grid-cols-2 gap-8 md:col-span-12 md:grid-cols-4">
-              {gallery.map((g) => (
-                <figure key={g.src} className="relative aspect-[4/5] overflow-hidden rounded-card">
-                  <Image
-                    src={g.src}
-                    alt={g.alt}
-                    fill
-                    sizes="(min-width: 768px) 25vw, 50vw"
-                    className="object-cover"
-                  />
-                </figure>
-              ))}
-            </div>
+            <Gallery
+              photos={photos}
+              labels={{
+                view: galleryT("view"),
+                close: galleryT("close"),
+                prev: galleryT("prev"),
+                next: galleryT("next"),
+                // Mall som "Bild {current} av {total}". Funktioner kan inte skickas till webbläsarkomponenter, bara text.
+                counter: galleryT.raw("label") as string,
+                credit: galleryT("credit"),
+              }}
+            />
             <p className="-mt-6 text-xs italic text-ink/60 md:col-span-12">{galleryT("credit")}</p>
           </div>
         </section>
