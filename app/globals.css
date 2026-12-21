@@ -38,3 +38,12 @@ body {
   color: var(--color-ink);
   font-family: var(--font-sans);
 }
+
+/* Rubriker radbryts jämnt, så att inget ord blir ensamt på sista raden
+   (samma intryck på mobil, surfplatta och dator). */
+h1,
+h2,
+h3,
+blockquote p {
+  text-wrap: balance;
+}

@@ -37,5 +37,11 @@ npm run build       # produktionsbygge (kontrollerar även att sv/en har samma n
 - Ton: all text i jag-form, aldrig "vi" (Jannis arbetar ensam).
 - Matbilder: ange alltid "Foto: Jannis Tordheim". Alla porträtt av Jannis (jannis*.jpg): "Foto: Amanda Lindgren". Inga lånade bilder eller illustrationer från nätet.
 
+## Samma utseende på alla skärmar (Jannis, 2026-12-21)
+- Sidan ska se likadan ut på mobil, surfplatta och dator: samma ordning, samma bildproportioner, samma stil.
+  På smala skärmar får kolumner läggas under varandra, men i samma ordning. Bildrader (triptyken, bakelserna) behåller sin rad.
+- Inget får hoppa när sidan laddar: bilder har alltid fast format (aspect-ratio), typsnitt via next/font.
+- Före varje publicering: skärmdumpar i 390 px (mobil), 820 px (surfplatta) och 1280 px (dator).
+
 ## Kvalitetskrav
 typecheck, lint och build måste passera före varje merge. Beslut dokumenteras daterade i `docs/decisions.md`.

@@ -366,7 +366,7 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
               </p>
             </Reveal>
             {/* Hembakat: fem bilder i en rad, texten under */}
-            <div className="grid grid-cols-2 gap-4 md:col-span-12 md:grid-cols-5">
+            <div className="grid grid-cols-5 gap-2 md:col-span-12 md:gap-4">
               {bakingImages.map((src, i) => (
                 <div key={src} className="relative aspect-[4/5] overflow-hidden rounded-card">
                   <Image
