@@ -177,7 +177,7 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
                   </div>
                 ))}
               </div>
-              <figcaption className="mt-2 text-xs italic text-ink/60">{about("photoCredit")}</figcaption>
+              <figcaption className="mt-3 text-sm text-ink/80">{about("photoCredit")}</figcaption>
             </figure>
             <Reveal className="md:col-span-6">
               <p className="text-lg leading-relaxed">{about("text")}</p>
