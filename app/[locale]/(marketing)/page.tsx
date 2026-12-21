@@ -87,7 +87,6 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
               <p className="mt-8 max-w-prose text-lg leading-relaxed text-surface/85">
                 {hero("lead")}
               </p>
-              <p className="mt-4 font-display text-xl italic text-surface">{hero("tagline")}</p>
               <div className="mt-10 flex flex-wrap gap-4">
                 <a href="#kontakt" className={`${button} bg-accent text-ink hover:brightness-110`}>
                   {hero("cta")}
