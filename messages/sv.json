@@ -79,28 +79,28 @@
         "wine": ""
       },
       {
-        "name": "Råbiff",
-        "desc": "Vinägrett på ugnsbakad lök, picklade korianderfrön, dragonkräm och surdegssmul",
+        "name": "Råbiff med vinägrett på ugnsbakad lök",
+        "desc": "Dragonmajonnäs, picklade korianderfrön och krispig surdeg.",
         "wine": "Bishop's Peak Pinot Noir 2023 · Kalifornien"
       },
       {
-        "name": "Gnudi",
-        "desc": "Parmigiano Reggiano, ricotta, kapris, gravad citron, vildoregano, pinjenötter och koleldad tomatbuljong",
+        "name": "Ricottagnudi med koleldad tomatbuljong",
+        "desc": "Gnudi på ricotta och parmesan, med gravad citron, torkad kapris, rostade pinjenötter och plockad vildoregano.",
         "wine": "Bender Riesling 2025 · Pfalz"
       },
       {
-        "name": "Kycklingballotine",
-        "desc": "Svensk gårdskyckling, skum på murklor och vin jaune, salviasmörad sötpotatispavé",
+        "name": "Kycklingballotine med räkmousseline, skummad vin jaune- och murkelsås och salviasmörad sötpotatispavé",
+        "desc": "",
         "wine": "Poggio San Polo Chianti 2025 · Toscana"
       },
       {
-        "name": "Gorgonzolapannacotta",
-        "desc": "Dragonkanderade pistagenötter, päron och rödlöksmarmelad",
+        "name": "Gorgonzolapannacotta med rödlöksmarmelad, dragonkanderade pistagenötter och pocherat päron",
+        "desc": "",
         "wine": "Château Menota 2022 · Bordeaux"
       },
       {
-        "name": "Äppel- och kumminparfait",
-        "desc": "Fransk mandelkaka med rosmarinsocker, granny smith-snö, stekt jäst och yoghurtchips",
+        "name": "Äppel- och kumminparfait med fransk mandelkaka, stekt jäst och frostad granny smith",
+        "desc": "",
         "wine": "Castiôn Moscato d'Asti 2025 · Piemonte"
       }
     ]

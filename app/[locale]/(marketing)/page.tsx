@@ -197,8 +197,8 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
               <ol className="mt-8 grid grid-cols-1 gap-x-8 gap-y-5 sm:grid-cols-2">
                 {courses.map((c) => (
                   <li key={c.name} className="border-t border-surface/15 pt-4">
-                    <h3 className="font-display text-xl font-semibold">{c.name}</h3>
-                    <p className="mt-1 text-base leading-snug text-surface/90">{c.desc}</p>
+                    <h3 className="font-display text-lg font-semibold leading-snug">{c.name}</h3>
+                    {c.desc && <p className="mt-1 text-base leading-snug text-surface/90">{c.desc}</p>}
                     {c.wine && <p className="mt-1.5 text-sm italic text-accent-light">{c.wine}</p>}
                   </li>
                 ))}
